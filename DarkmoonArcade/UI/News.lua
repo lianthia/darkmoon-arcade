@@ -26,6 +26,19 @@ local CAMP_ART, CAMP_V0, CAMP_V1 = 2821800, 0.255, 0.815
 -- is dimmed and says so.
 News.VERSIONS = {
     {
+        version = "1.7.0",
+        headline = true,
+        -- The Lantern Leap tile: the Moonglade night with lanterns rising to the moon.
+        art = { tex = "tiles/lanternleap", width = 512, height = 256, texWidth = 512, texHeight = 256, v = 0.5,
+            logo = { tex = "lantern/logo", width = 240, height = 120 } },
+        items = {
+            { icon = "INV_Misc_Lantern_01", key = 1 },
+            { icon = "INV_Holiday_Christmas_Present_01", key = 2 },
+            { icon = "INV_Misc_Map_01", key = 3 },
+        },
+        thanks = "INV_ValentinesCard02",
+    },
+    {
         version = "1.6.4",
         items = {
             { icon = "INV_Jewelcrafting_Gem_21", key = 1 },

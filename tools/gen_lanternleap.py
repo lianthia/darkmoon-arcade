@@ -231,6 +231,30 @@ def wings():
     save(arr_img(a), "puff")
 
 
+def logo():
+    """The title, 512 x 256: "Lantern Leap" in Friz Quadrata, gold with a dark rim and a warm glow."""
+    from PIL import ImageFont
+    font_path = ROOT / "tools" / ".cache" / "font_frizqt__.ttf"
+    w, h = 512, 256
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    font = ImageFont.truetype(str(font_path), 92)
+    lines = ["Lantern", "Leap"]
+    glow = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    gd = ImageDraw.Draw(glow)
+    d = ImageDraw.Draw(img)
+    ys = [28, 128]
+    for text, y in zip(lines, ys):
+        tw = gd.textlength(text, font=font)
+        x = (w - tw) / 2
+        gd.text((x, y), text, font=font, fill=(255, 150, 60, 200), stroke_width=14, stroke_fill=(255, 150, 60, 200))
+    img.alpha_composite(glow.filter(ImageFilter.GaussianBlur(10)))
+    for text, y in zip(lines, ys):
+        tw = d.textlength(text, font=font)
+        x = (w - tw) / 2
+        d.text((x, y), text, font=font, fill=(255, 214, 110, 255), stroke_width=6, stroke_fill=(70, 32, 10, 255))
+    save(img, "logo")
+
+
 def tile():
     """Launcher tile, 512 x 256: the Moonglade night, a trail of lanterns rising to the moon."""
     w, h = 512, 256
@@ -343,6 +367,7 @@ def main():
     gift()
     wings()
     tile()
+    logo()
     sounds()
     print("ok")
 

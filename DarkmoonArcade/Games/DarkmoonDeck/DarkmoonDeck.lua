@@ -32,7 +32,7 @@ local KEY_SELECT = { ["1"] = 1, ["2"] = 2, ["3"] = 3, ["4"] = 4, ["5"] = 5, ["6"
 
 local Module = {
     id = "darkmoondeck",
-    rank = 2,
+    rank = 4.5, -- Lantern Leap took its place among the games to discover
     fieldWidth = W,
     nameKey = "DD_NAME",
     genreKey = "GENRE_CARDS",

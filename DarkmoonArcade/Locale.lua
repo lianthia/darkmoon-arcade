@@ -9,6 +9,14 @@ function ns.AddStrings(language, values)
 end
 
 ns.AddStrings("enUS", {
+    NEWS_170_HEADLINE = "New game: Lantern Leap",
+    NEWS_170_1_TITLE = "Lantern Leap",
+    NEWS_170_1_TEXT = "A little whelp leaps from lantern to lantern into the night sky over the Moonglade. Every lantern throws it higher and is worth more than the last; a firework rocket doubles your score. With high scores, guild records and 12 achievements.",
+    NEWS_170_2_TITLE = "Winter Veil season",
+    NEWS_170_2_TEXT = "From December 1 to January 6 the valley turns snowy: ornaments instead of lanterns, a gift instead of the rocket. The rest of the year you leap over the Moonglade - or choose the theme yourself in the menu.",
+    NEWS_170_3_TITLE = "A new place in the navigation",
+    NEWS_170_3_TEXT = "Lantern Leap now sits in the navigation and among the games to discover, where Darkmoon Deck used to be. Darkmoon Deck is still under All games.",
+    NEWS_170_THANKS = "Many thanks to abufufu on CurseForge for the idea of a game where you leap from light to light ever higher!",
     NEWS_164_1_TITLE = "Special gems you can tell apart",
     NEWS_164_1_TEXT = "In Jewels of Uldum, special gems are now gems of their own: flame gems a brilliant cut, star gems a sparkling cut, in their colour. The help has a new page, Gems, that shows every kind of gem in every colour and what it does.",
     NEWS_164_THANKS = "Many thanks to stonevigil on CurseForge for pointing out that the special gems looked like plain ones!",
@@ -298,6 +306,14 @@ ns.AddStrings("enUS", {
 })
 
 ns.AddStrings("deDE", {
+    NEWS_170_HEADLINE = "Neues Spiel: Lantern Leap",
+    NEWS_170_1_TITLE = "Lantern Leap",
+    NEWS_170_1_TEXT = "Ein kleiner Welpe springt von Laterne zu Laterne in den Nachthimmel über der Mondlichtung. Jede Laterne wirft ihn höher und bringt mehr Punkte als die vorige; eine Feuerwerksrakete verdoppelt deine Punkte. Mit Bestenliste, Gildenrekorden und 12 Erfolgen.",
+    NEWS_170_2_TITLE = "Winterhauchfest-Zeit",
+    NEWS_170_2_TEXT = "Vom 1. Dezember bis 6. Januar wird es verschneit: Christbaumkugeln statt Laternen, ein Geschenk statt der Rakete. Den Rest des Jahres springst du über der Mondlichtung – oder du wählst das Thema im Menü selbst.",
+    NEWS_170_3_TITLE = "Neuer Platz in der Navigation",
+    NEWS_170_3_TEXT = "Lantern Leap steht jetzt in der Navigation und unter „Entdecken“, wo vorher Darkmoon Deck war. Darkmoon Deck findest du weiterhin unter „Alle Spiele“.",
+    NEWS_170_THANKS = "Vielen Dank an abufufu auf CurseForge für die Idee zu einem Spiel, in dem man von Licht zu Licht immer höher springt!",
     NEWS_164_1_TITLE = "Spezialjuwelen erkennbar",
     NEWS_164_1_TEXT = "In Jewels of Uldum sind Spezialsteine jetzt eigene Edelsteine: Flammensteine im Brillantschliff, Sternsteine funkelnd geschliffen, jeweils in ihrer Farbe. Die Hilfe hat eine neue Seite „Edelsteine“, die jede Art in jeder Farbe zeigt und erklärt, was sie auslöst.",
     NEWS_164_THANKS = "Vielen Dank an stonevigil auf CurseForge für den Hinweis, dass die Spezialjuwelen wie normale aussahen!",
@@ -584,6 +600,14 @@ ns.AddStrings("deDE", {
 })
 
 ns.AddStrings("frFR", {
+    NEWS_170_HEADLINE = "Nouveau jeu : Lantern Leap",
+    NEWS_170_1_TITLE = "Lantern Leap",
+    NEWS_170_1_TEXT = "Un petit dragonnet bondit de lanterne en lanterne dans le ciel nocturne au-dessus de Reflet-de-Lune. Chaque lanterne le lance plus haut et rapporte plus que la précédente ; une fusée de feu d'artifice double votre score. Avec meilleurs scores, records de guilde et 12 hauts faits.",
+    NEWS_170_2_TITLE = "La saison du Voile d'hiver",
+    NEWS_170_2_TEXT = "Du 1er décembre au 6 janvier, la vallée se couvre de neige : des boules de Noël au lieu des lanternes, un cadeau au lieu de la fusée. Le reste de l'année, vous bondissez au-dessus de Reflet-de-Lune – ou choisissez le thème dans le menu.",
+    NEWS_170_3_TITLE = "Une nouvelle place dans la navigation",
+    NEWS_170_3_TEXT = "Lantern Leap se trouve désormais dans la navigation et parmi les jeux à découvrir, à la place de Darkmoon Deck. Darkmoon Deck reste disponible sous Tous les jeux.",
+    NEWS_170_THANKS = "Un grand merci à abufufu sur CurseForge pour l'idée d'un jeu où l'on bondit de lumière en lumière toujours plus haut !",
     NEWS_164_1_TITLE = "Des joyaux spéciaux reconnaissables",
     NEWS_164_1_TEXT = "Dans Jewels of Uldum, les gemmes spéciales sont désormais des gemmes à part : taille brillant pour les gemmes de flamme, taille scintillante pour les gemmes étoile, dans leur couleur. L'aide a une nouvelle page, Gemmes, qui montre chaque type dans chaque couleur et ce qu'il déclenche.",
     NEWS_164_THANKS = "Un grand merci à stonevigil sur CurseForge d'avoir signalé que les joyaux spéciaux ressemblaient aux joyaux normaux !",
@@ -866,6 +890,14 @@ ns.AddStrings("frFR", {
 })
 
 ns.AddStrings("esES", {
+    NEWS_170_HEADLINE = "Nuevo juego: Lantern Leap",
+    NEWS_170_1_TITLE = "Lantern Leap",
+    NEWS_170_1_TEXT = "Un pequeño vástago salta de farol en farol hacia el cielo nocturno sobre Claro de la Luna. Cada farol lo lanza más alto y vale más que el anterior; un cohete de fuegos artificiales duplica tus puntos. Con mejores puntuaciones, récords de hermandad y 12 logros.",
+    NEWS_170_2_TITLE = "La temporada del Festival de Invierno",
+    NEWS_170_2_TEXT = "Del 1 de diciembre al 6 de enero el valle se cubre de nieve: adornos en lugar de faroles y un regalo en lugar del cohete. El resto del año saltas sobre Claro de la Luna, o eliges el tema tú mismo en el menú.",
+    NEWS_170_3_TITLE = "Un nuevo sitio en la navegación",
+    NEWS_170_3_TEXT = "Lantern Leap está ahora en la navegación y entre los juegos por descubrir, donde antes estaba Darkmoon Deck. Darkmoon Deck sigue en Todos los juegos.",
+    NEWS_170_THANKS = "¡Muchas gracias a abufufu en CurseForge por la idea de un juego en el que se salta de luz en luz cada vez más alto!",
     NEWS_164_1_TITLE = "Gemas especiales reconocibles",
     NEWS_164_1_TEXT = "En Jewels of Uldum, las gemas especiales son ahora gemas propias: las de llama con talla brillante y las estrella con una talla centelleante, cada una en su color. La ayuda tiene una página nueva, Gemas, que muestra cada tipo en cada color y lo que provoca.",
     NEWS_164_THANKS = "¡Muchas gracias a stonevigil en CurseForge por avisar de que las gemas especiales parecían normales!",
@@ -1148,6 +1180,14 @@ ns.AddStrings("esES", {
 })
 
 ns.AddStrings("ruRU", {
+    NEWS_170_HEADLINE = "Новая игра: Lantern Leap",
+    NEWS_170_1_TITLE = "Lantern Leap",
+    NEWS_170_1_TEXT = "Маленький дракончик прыгает с фонаря на фонарь в ночное небо над Лунной поляной. Каждый фонарь подбрасывает его выше и приносит больше очков, чем предыдущий; фейерверк удваивает счёт. С таблицей рекордов, рекордами гильдии и 12 достижениями.",
+    NEWS_170_2_TITLE = "Пора Зимнего покрова",
+    NEWS_170_2_TEXT = "С 1 декабря по 6 января долина покрывается снегом: ёлочные шары вместо фонарей, подарок вместо фейерверка. В остальное время вы прыгаете над Лунной поляной – или выбираете тему сами в меню.",
+    NEWS_170_3_TITLE = "Новое место в навигации",
+    NEWS_170_3_TEXT = "Lantern Leap теперь в навигации и среди игр в разделе «Обзор», на месте Darkmoon Deck. Darkmoon Deck по-прежнему в разделе «Все игры».",
+    NEWS_170_THANKS = "Большое спасибо abufufu на CurseForge за идею игры, в которой прыгаешь от огонька к огоньку всё выше!",
     NEWS_164_1_TITLE = "Особые самоцветы теперь заметны",
     NEWS_164_1_TEXT = "В Jewels of Uldum особые самоцветы теперь выглядят как отдельные камни: огненные – бриллиантовой огранки, звёздные – с искрящейся огранкой, каждый своего цвета. В справке появилась страница «Самоцветы»: все виды во всех цветах и что они делают.",
     NEWS_164_THANKS = "Большое спасибо stonevigil на CurseForge за замечание, что особые самоцветы выглядели как обычные!",
@@ -1431,6 +1471,14 @@ ns.AddStrings("ruRU", {
 })
 
 ns.AddStrings("zhCN", {
+    NEWS_170_HEADLINE = "新游戏：Lantern Leap",
+    NEWS_170_1_TITLE = "Lantern Leap",
+    NEWS_170_1_TEXT = "一只小雏龙在月光林地的夜空中从一盏灯笼跳向另一盏。每盏灯笼都把它抛得更高，分数也比上一盏更多；烟花火箭可让分数翻倍。附带排行榜、公会纪录和 12 项成就。",
+    NEWS_170_2_TITLE = "冬幕节时节",
+    NEWS_170_2_TEXT = "12 月 1 日至 1 月 6 日，山谷银装素裹：彩球取代灯笼，礼物取代火箭。其余时间你在月光林地上空跳跃——也可以在菜单中自选主题。",
+    NEWS_170_3_TITLE = "导航中的新位置",
+    NEWS_170_3_TEXT = "Lantern Leap 现在位于导航栏和“发现”中原 Darkmoon Deck 的位置。Darkmoon Deck 仍可在“全部游戏”中找到。",
+    NEWS_170_THANKS = "非常感谢 CurseForge 用户 abufufu 提出了一款从一盏灯跃向另一盏、越跳越高的游戏创意！",
     NEWS_164_1_TITLE = "特殊宝石一眼可辨",
     NEWS_164_1_TEXT = "在 Jewels of Uldum 中，特殊宝石现在拥有独立外观：火焰宝石为明亮式切割，星辰宝石为闪耀切割，颜色与本色一致。帮助中新增“宝石”页面，展示每种宝石的所有颜色及其效果。",
     NEWS_164_THANKS = "非常感谢 CurseForge 用户 stonevigil 指出特殊宝石看起来和普通宝石一样！",

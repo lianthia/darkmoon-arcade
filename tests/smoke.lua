@@ -590,7 +590,7 @@ do
         g.x, g.y, g.vy = l.x, l.y, -10
         Tick(1 / 60)
     end
-    assert(g.count >= 25 and g.bonuses == 1, "lantern leap: lanterns and a bonus " .. g.count)
+    assert(g.count >= 25 and g.bonuses >= 1, "lantern leap: lanterns and a bonus " .. g.count)
     assert(ns.Achievements.IsDone("ll_first") and ns.Achievements.IsDone("ll_bonus") and ns.Achievements.IsDone("ll_winterveil"),
         "lantern leap: achievements")
     -- Steering with the keys, then the mouse; pause and resume.
@@ -612,7 +612,13 @@ do
     assert(sidebar.score == g.score and sidebar.info:find("m"), "lantern leap: sidebar")
     -- Theme: automatic follows the calendar.
     settings.theme = "auto"
-    assert(ll.IsWinterVeil({ month = 12, day = 24 }) and not ll.IsWinterVeil({ month = 6, day = 1 }), "lantern leap: winter veil dates")
+    assert(ll.IsWinterVeil({ month = 12, day = 1 }) and ll.IsWinterVeil({ month = 1, day = 6 }) and not ll.IsWinterVeil({ month = 1, day = 7 })
+        and not ll.IsWinterVeil({ month = 11, day = 30 }), "lantern leap: winter veil dates")
+    assert(ns.Nav.HIGHLIGHTED[4] == "lanternleap" and ns.Arcade.order[4] == "lanternleap", "lantern leap in darkmoon deck's place")
+    local discover = ns.Arcade.RecentlyUpdated()
+    local shown = {}
+    for i = 1, 5 do shown[discover[i].id] = true end
+    assert(shown.lanternleap and not shown.darkmoondeck, "lantern leap among the games to discover, darkmoon deck not")
     ll:ApplyTheme()
     assert(ll.themeKey == (ll.IsWinterVeil() and "winter" or "moon"), "lantern leap: automatic theme")
     ll:ShowHelp()

@@ -147,11 +147,11 @@ test("pause stops time, resume goes on", function()
     eq(g.state, "PLAYING")
 end)
 
-test("winter veil runs from December 15 to January 2", function()
+test("the winter veil theme runs from December 1 to January 6", function()
     local IsWinterVeil = ns.LanternLeap.Module and ns.LanternLeap.Module.IsWinterVeil
     if not IsWinterVeil then return end
-    assert(IsWinterVeil({ month = 12, day = 15 }) and IsWinterVeil({ month = 12, day = 31 }) and IsWinterVeil({ month = 1, day = 2 }))
-    assert(not IsWinterVeil({ month = 12, day = 14 }) and not IsWinterVeil({ month = 1, day = 3 }) and not IsWinterVeil({ month = 7, day = 1 }))
+    assert(IsWinterVeil({ month = 12, day = 1 }) and IsWinterVeil({ month = 12, day = 31 }) and IsWinterVeil({ month = 1, day = 6 }))
+    assert(not IsWinterVeil({ month = 11, day = 30 }) and not IsWinterVeil({ month = 1, day = 7 }) and not IsWinterVeil({ month = 7, day = 1 }))
 end)
 
 return passed, failed

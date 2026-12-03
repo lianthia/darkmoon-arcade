@@ -1,5 +1,5 @@
 -- Lantern Leap: a little whelp leaps from lantern to lantern into the night sky. All year over the
--- Moonglade; during the Feast of Winter Veil (Dec 15 - Jan 2) in a snowy valley with ornaments and
+-- Moonglade; in the Winter Veil season (Dec 1 - Jan 6) in a snowy valley with ornaments and
 -- gifts. The theme can also be chosen in the menu and the options.
 
 local _, ns = ...
@@ -23,8 +23,9 @@ local function Sound(name) Media.Play("lantern/" .. name) end
 
 local Module = {
     id = "lanternleap",
-    rank = 3.5,
-    preview = true,
+    -- In Darkmoon Deck's place: in the navigation and among the games to discover.
+    rank = 2,
+    updated = "1.2.0",
     nameKey = "LL_NAME",
     genreKey = "GENRE_ARCADE",
     taglineKey = "LL_CARD_TEXT",
@@ -35,7 +36,7 @@ local Module = {
     defaults = { theme = "auto", lanterns = 0, bestHeight = 0 },
 }
 
--- Moonglade all year, the Feast of Winter Veil from December 15 to January 2.
+-- Moonglade all year, Winter Veil from December 1 to January 6 (both included).
 local THEMES = {
     moon = {
         sky = "sky_moon", hills = "hills_moon", ground = "ground_moon", object = "lantern", bonus = "rocket",
@@ -50,7 +51,7 @@ local THEME_CHOICES = { "auto", "moon", "winter" }
 
 function Module.IsWinterVeil(t)
     t = t or date("*t")
-    return (t.month == 12 and t.day >= 15) or (t.month == 1 and t.day <= 2)
+    return t.month == 12 or (t.month == 1 and t.day <= 6)
 end
 
 local function Settings() return Arcade.Settings(Module) end
