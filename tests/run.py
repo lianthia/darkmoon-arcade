@@ -20,6 +20,7 @@ def main() -> int:
         "Games/MurlocBlast/Levels.lua",
         "Games/MurlocBlast/Game.lua",
         "Games/FlappyGriffin/Game.lua",
+        "Games/LanternLeap/Game.lua",
         "Games/JewelsOfUldum/Game.lua",
         "Games/GoblinSlots/Game.lua",
         "Games/Spellbounce/Maps.lua",

@@ -139,6 +139,37 @@ Tab("jewels_help", function()
     ns.Window.activeGame:ShowHelp()
 end)
 Tab("jewels_helpgems", function() ns.Window.activeGame.overlay:Show("helpgems") end)
+-- Lantern Leap: the menu, then a run in both themes (the whelp mid-climb).
+local function LanternRun(theme, climb)
+    ns.Window.frame:Show()
+    ns.Bell:Close()
+    ns.Window:OpenGame("lanternleap")
+    local ll = ns.Window.activeGame
+    ns.Arcade.Settings(ll).theme = theme
+    ll:NewRun()
+    local g = ll.game
+    g:Jump()
+    for _ = 1, climb do
+        local l = g.lanterns[1]
+        g.x, g.y, g.vy = l.x, l.y, -10
+        g:Update(1 / 60)
+    end
+    for _ = 1, 20 do ll:OnUpdate(1 / 60) end
+end
+Tab("ll_menu", function()
+    ns.Window.frame:Show()
+    ns.Bell:Close()
+    ns.Window:OpenGame("lanternleap")
+    local ll = ns.Window.activeGame
+    ns.Arcade.Settings(ll).theme = "moon"
+    ll:ApplyTheme()
+    ll:ResetRun()
+    ll.overlay:Show("menu")
+end)
+Tab("ll_moon_start", function() LanternRun("moon", 1) end)
+Tab("ll_moon_high", function() LanternRun("moon", 30) end)
+Tab("ll_winter_start", function() LanternRun("winter", 2) end)
+Tab("ll_winter_high", function() LanternRun("winter", 25) end)
 -- Jewels of Ul'dum: the special gems next to plain ones (flame, star, prism, time).
 Tab("jewels_specials", function()
     ns.Window.frame:Show()

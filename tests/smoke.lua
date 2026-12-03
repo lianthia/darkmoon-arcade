@@ -305,7 +305,7 @@ assert(not ns.DevCopyActive(), "disabled dev copy does not count")
 C_AddOns = nil
 
 local Window, Arcade = ns.Window, ns.Arcade
-assert(#Arcade.order == 8, "eight games registered")
+assert(#Arcade.order == 9, "nine games registered")
 assert(Arcade.order[1] == "mercenaries", "Mercenaries first")
 assert(Arcade.order[2] == "bridgearchitect", "then the newest game")
 assert(Arcade.order[3] == "spellbounce", "then the most popular game")
@@ -570,6 +570,59 @@ for step = 1, 900 do
 end
 assert(results.murloc > 0 and results.flappy > 0 and results.jewels > 0 and results.slots > 0 and results.spell > 0 and results.deck > 0,
     ("all games were played: %d %d %d %d %d %d"):format(results.murloc, results.flappy, results.jewels, results.slots, results.spell, results.deck))
+
+-- Lantern Leap: jump, a few lanterns, a bonus, out; the theme by date and by choice.
+do
+    SlashCmdList.DARKMOONARCADE("lanternleap")
+    local ll = Window.activeGame
+    assert(ll and ll.id == "lanternleap" and ll.overlay.current == "menu", "lantern leap: the menu")
+    local settings = ns.Arcade.Settings(ll)
+    settings.theme = "winter"
+    ll:ApplyTheme()
+    assert(ll.themeKey == "winter", "lantern leap: winter veil theme")
+    ll:NewRun()
+    local g = ll.game
+    Window.frame._scripts.OnKeyDown(Window.frame, "SPACE")
+    assert(g.state == "PLAYING", "lantern leap: jumped")
+    for i = 1, 25 do
+        local l = g.lanterns[1]
+        if i == 22 then l.kind = "bonus" end
+        g.x, g.y, g.vy = l.x, l.y, -10
+        Tick(1 / 60)
+    end
+    assert(g.count >= 25 and g.bonuses == 1, "lantern leap: lanterns and a bonus " .. g.count)
+    assert(ns.Achievements.IsDone("ll_first") and ns.Achievements.IsDone("ll_bonus") and ns.Achievements.IsDone("ll_winterveil"),
+        "lantern leap: achievements")
+    -- Steering with the keys, then the mouse; pause and resume.
+    Window.frame._scripts.OnKeyDown(Window.frame, "D")
+    Tick(0.2)
+    Window.frame._scripts.OnKeyUp(Window.frame, "D")
+    Window.frame._scripts.OnKeyDown(Window.frame, "P")
+    assert(g.state == "PAUSED" and ll.overlay.current == "pause", "lantern leap: paused")
+    Window.frame._scripts.OnKeyDown(Window.frame, "P")
+    assert(g.state == "PLAYING", "lantern leap: resumed")
+    -- Nothing left to catch: the run ends and the result shows.
+    for _, l in ipairs(g.lanterns) do l.baseX, l.x, l.sway = -500, -500, 0 end
+    g.lanterns = {}
+    g.topY = 1e9
+    Tick(8)
+    assert(g.state == "OVER" and ll.overlay.current == "over", "lantern leap: game over page")
+    assert(ns.Scores.Best("lanternleap", "default") and settings.bestHeight > 0, "lantern leap: score and height kept")
+    local sidebar = ll:Sidebar()
+    assert(sidebar.score == g.score and sidebar.info:find("m"), "lantern leap: sidebar")
+    -- Theme: automatic follows the calendar.
+    settings.theme = "auto"
+    assert(ll.IsWinterVeil({ month = 12, day = 24 }) and not ll.IsWinterVeil({ month = 6, day = 1 }), "lantern leap: winter veil dates")
+    ll:ApplyTheme()
+    assert(ll.themeKey == (ll.IsWinterVeil() and "winter" or "moon"), "lantern leap: automatic theme")
+    ll:ShowHelp()
+    assert(ll.overlay.current == "help", "lantern leap: help")
+    ns.Widgets.BackFromSubPage(ll)
+    ll:ShowAchievements()
+    assert(ll.overlay.current == "achievements", "lantern leap: achievements page")
+    ns.Widgets.BackFromSubPage(ll)
+    assert(#ll:StatLines() == 2 and #ll:Options() == 1, "lantern leap: stats and options")
+end
 
 -- Darkmoon Deck: win an attraction, shop, then run out of plays.
 SlashCmdList.DARKMOONARCADE("darkmoondeck")

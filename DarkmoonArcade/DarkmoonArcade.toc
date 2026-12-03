@@ -42,6 +42,9 @@ Games\MurlocBlast\MurlocBlast.lua
 Games\FlappyGriffin\Locale.lua
 Games\FlappyGriffin\Game.lua
 Games\FlappyGriffin\FlappyGriffin.lua
+Games\LanternLeap\Locale.lua
+Games\LanternLeap\Game.lua
+Games\LanternLeap\LanternLeap.lua
 
 Games\JewelsOfUldum\Locale.lua
 Games\JewelsOfUldum\Game.lua
