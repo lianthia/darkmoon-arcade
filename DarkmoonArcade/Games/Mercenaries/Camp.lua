@@ -380,6 +380,7 @@ function Module:RefreshCamp()
     view.help.sub:SetText("")
     view.workshop.plaque.text:SetText(L.MC_WORKSHOP)
     view.workshop.sub:SetText(L.MC_WORKSHOP_SUB)
+    self:RefreshSeasonal()
     self:CheckPendingItems()
 end
 

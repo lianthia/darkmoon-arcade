@@ -51,6 +51,19 @@
    "zhCN": "阿库麦尔钳嘴龟"
   }
  },
+ "Alterac Yeti": {
+  "de": "Alterac Yeti",
+  "display": 10946,
+  "id": 13959,
+  "info": "",
+  "name": "Alterac Yeti",
+  "names": {
+   "esES": "Yeti de Alterac",
+   "frFR": "Yéti d'Alterac",
+   "ruRU": "Альтеракский йети",
+   "zhCN": "奥特兰克雪人"
+  }
+ },
  "Alzzin the Wildshaper": {
   "de": "Alzzin der Wildformer",
   "display": 14416,
@@ -1403,6 +1416,19 @@
    "frFR": "Capitaine Kromcrush",
    "ruRU": "Капитан Давигром",
    "zhCN": "克罗卡斯"
+  }
+ },
+ "Cave Yeti": {
+  "de": "Höhlenyeti",
+  "display": 3206,
+  "id": 2248,
+  "info": "",
+  "name": "Cave Yeti",
+  "names": {
+   "esES": "Yeti de cuevas",
+   "frFR": "Yéti des grottes",
+   "ruRU": "Пещерный йети",
+   "zhCN": "洞穴雪人"
   }
  },
  "Caverndeep Ambusher": {
@@ -9212,6 +9238,19 @@
    "zhCN": "被遗弃者"
   }
  },
+ "The Abominable Greench": {
+  "de": "Der monströse Griesgram",
+  "display": 13644,
+  "id": 13602,
+  "info": "",
+  "name": "The Abominable Greench",
+  "names": {
+   "esES": "Grinch el Abominable",
+   "frFR": "L'abominable Grinche",
+   "ruRU": "Омерзительный Гринч",
+   "zhCN": "格林奇"
+  }
+ },
  "The Baron": {
   "de": "Der Baron",
   "display": 144188,
@@ -10175,6 +10214,19 @@
    "zhCN": "树林蜘蛛"
   }
  },
+ "Wendigo": {
+  "de": "Wendigo",
+  "display": 950,
+  "id": 1135,
+  "info": "",
+  "name": "Wendigo",
+  "names": {
+   "esES": "Wendigo",
+   "frFR": "Wendigo",
+   "ruRU": "Вендиго",
+   "zhCN": "雪怪"
+  }
+ },
  "Wildplains Patriarch": {
   "de": "Wildebenenpatriarch",
   "display": 1977,
@@ -10251,6 +10303,19 @@
    "frFR": "Entourloupeur Follengeance",
    "ruRU": "Плут из племени Исчадий Природы",
    "zhCN": "荒野欺诈者"
+  }
+ },
+ "Winter Wolf": {
+  "de": "Winterwolf",
+  "display": 785,
+  "id": 1131,
+  "info": "",
+  "name": "Winter Wolf",
+  "names": {
+   "esES": "Lobo invernal",
+   "frFR": "Loup blanc",
+   "ruRU": "Снежный волк",
+   "zhCN": "冬狼"
   }
  },
  "Winterfall Den Watcher": {

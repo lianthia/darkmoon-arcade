@@ -245,6 +245,10 @@ MC.Enemies = {
     blighted_horror = { npc = 8521, display = 11171, role = "protector", race = "undead", hp = 86, atk = 6, abilities = { "e_plague", "e_slam" } },
     skeletal_berserker = { npc = 10391, display = 9784, role = "fighter", race = "undead", hp = 60, atk = 8, abilities = { "e_cleave", "e_enrage" } },
     thuzadin_necromancer = { npc = 10400, display = 10539, role = "caster", race = "undead", hp = 52, atk = 4, abilities = { "e_shadowbolt", "e_volley" } },
+    alterac_yeti = { npc = 13959, display = 10946, role = "protector", race = "beast", hp = 83, atk = 6, abilities = { "e_slam", "e_thunderclap" } },
+    cave_yeti = { npc = 2248, display = 3206, role = "fighter", race = "beast", hp = 60, atk = 8, abilities = { "e_claw", "e_enrage" } },
+    wendigo = { npc = 1135, display = 950, role = "protector", race = "beast", hp = 79, atk = 6, abilities = { "e_claw", "e_guard" } },
+    winter_wolf = { npc = 1131, display = 785, role = "fighter", race = "beast", hp = 54, atk = 8, abilities = { "e_bite", "e_howl" } },
     winterfall_ursa = { npc = 7438, display = 6829, role = "protector", race = "furbolg", hp = 79, atk = 6, abilities = { "e_claw", "e_guard" } },
     winterfall_shaman = { npc = 7439, display = 6830, role = "caster", race = "furbolg", hp = 52, atk = 4, abilities = { "e_lightning", "e_heal" } },
     frostsaber_huntress = { npc = 7433, display = 11444, role = "fighter", race = "beast", hp = 54, atk = 8, abilities = { "e_bite", "e_claw" } },
@@ -767,6 +771,7 @@ MC.Enemies = {
     gandling = { npc = 1853, display = 11070, role = "caster", race = "human", hp = 230, atk = 8, boss = true, abilities = { "gandling_1", "gandling_2", "gandling_3" }, heroic = "gandling_h" },
     rivendare = { npc = 10440, display = 10729, role = "fighter", race = "undead", hp = 280, atk = 12, boss = true, abilities = { "rivendare_1", "rivendare_2", "rivendare_3" }, heroic = "rivendare_h" },
     winterfall = { npc = 10738, display = 9491, role = "fighter", race = "furbolg", hp = 240, atk = 11, boss = true, abilities = { "winterfall_1", "winterfall_2", "winterfall_3" }, heroic = "winterfall_h" },
+    greench = { npc = 13602, display = 13644, role = "protector", race = "giant", hp = 250, atk = 10, boss = true, abilities = { "greench_1", "greench_2", "greench_3" }, heroic = "greench_h" },
     cthun = { npc = 15727, display = 15787, role = "caster", race = "old god", hp = 340, atk = 10, boss = true, abilities = { "cthun_1", "cthun_2", "cthun_3" }, heroic = "cthun_h" },
     archimonde = { npc = 13083, display = 12990, role = "caster", race = "demon", hp = 320, atk = 10, boss = true, abilities = { "archimonde_1", "archimonde_2", "archimonde_3" }, heroic = "archimonde_h" },
 }

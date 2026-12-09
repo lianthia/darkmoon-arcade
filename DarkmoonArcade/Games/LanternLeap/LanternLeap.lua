@@ -50,8 +50,7 @@ local THEMES = {
 local THEME_CHOICES = { "auto", "moon", "winter" }
 
 function Module.IsWinterVeil(t)
-    t = t or date("*t")
-    return t.month == 12 or (t.month == 1 and t.day <= 6)
+    return ns.IsWinterVeil(t)
 end
 
 local function Settings() return Arcade.Settings(Module) end

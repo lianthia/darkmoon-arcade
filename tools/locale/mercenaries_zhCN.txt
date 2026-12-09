@@ -1419,3 +1419,27 @@ MC_ACH_RAID_UBRS	晋升者
 MC_ACH_RAID_UBRS_DESC	征服黑石塔上层。
 MC_ACH_RAID_UBRS_HEROIC	黑暗部落的克星
 MC_ACH_RAID_UBRS_HEROIC_DESC	在英雄模式下征服黑石塔上层。
+MC_Z_winterveil	冬幕节：奥特兰克山脉
+MC_WV_TITLE	冬幕节悬赏
+MC_WV_SUB	仅限 1 月 6 日前
+MC_WV_RUNNING	进行中
+MC_WV_TEXT	格林奇偷走了冬幕节的礼物，藏在白雪皑皑的奥特兰克山脉。杀出一条穿过雪人、温迪戈和冬狼的路，把礼物带回营地！
+MC_WV_LEVELS	敌人等级 %d-%d，与你的队伍相当
+MC_WV_UNTIL	每年 12 月 1 日至 1 月 6 日开放。
+MC_WV_BUSY	请先完成当前的悬赏。
+MC_WV_START	出发
+MC_ACH_WINTERVEIL	礼物物归原主
+MC_ACH_WINTERVEIL_DESC	在冬幕节悬赏中击败格林奇。
+MC_ACH_WINTERVEIL_FLAWLESS	欢乐的胜利
+MC_ACH_WINTERVEIL_FLAWLESS_DESC	在没有佣兵倒下的情况下赢得冬幕节悬赏。
+MC_A_greench_1	格林奇猛击
+MC_A_greench_2	雪球齐射
+MC_A_greench_3	偷走的欢乐
+MC_A_greench_h	节日狂怒
+MC_OPT_ABANDON	进行中的悬赏
+MC_OPT_ABANDON_TIP	结束进行中的悬赏，即使在战斗中也可以——以防卡住。已获得的经验会保留。
+MC_OPT_RESET	进度
+MC_RESET	重置 Mercenaries
+MC_OPT_RESET_TIP	从头开始 Mercenaries：佣兵、等级、硬币、物品和进行中的悬赏。你的选项、成就和最高分会保留。
+MC_RESET_TEXT	重置 Mercenaries？\n佣兵、等级、硬币、物品和进行中的悬赏将被删除。此操作无法撤销。
+MC_RESET_DONE	Mercenaries 已重置。

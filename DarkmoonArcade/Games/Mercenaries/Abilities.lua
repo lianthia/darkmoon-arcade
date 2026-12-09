@@ -475,6 +475,11 @@ Define("winterfall_1", "Ability_Druid_Rake", "physical", 5, 0, "enemy", { E("att
 Define("winterfall_2", "Spell_Frost_FrostShock", "frost", 6, 2, "none", { E("damage", 5, "all"), E("buff", "speed", 2, 2, "all") }, { harmful = true })
 Define("winterfall_3", "Spell_Nature_Purge", "nature", 3, 2, "none", { E("buff", "atk", 4, nil, "allies") }, { ai = 0.7 })
 Define("winterfall_h", "Spell_Shadow_UnholyFrenzy", "physical", 2, 3, "none", { E("buff", "atkPct", 0.5, 3, "self"), E("heal", 15, "self") })
+-- The Abominable Greench (the Winter Veil bounty, Seasonal.lua).
+Define("greench_1", "Ability_Druid_Maul", "physical", 5, 0, "enemy", { E("attack", 6) })
+Define("greench_2", "Spell_Frost_IceStorm", "frost", 6, 2, "none", { E("damage", 4, "all"), E("buff", "speed", 2, 2, "all") }, { harmful = true })
+Define("greench_3", "INV_Holiday_Christmas_Present_01", "physical", 3, 3, "none", { E("heal", 20, "self"), E("buff", "atk", 3, nil, "self") }, { ai = 0.7 })
+Define("greench_h", "Spell_Shadow_UnholyFrenzy", "physical", 2, 3, "none", { E("buff", "atkPct", 0.5, 3, "self"), E("heal", 15, "self") })
 
 Define("cthun_1", "INV_Misc_Eye_01", "shadow", 5, 0, "enemy", { E("damage", 11), E("damage", 5, "adjacent") })
 Define("cthun_2", "Spell_Shadow_Charm", "shadow", 9, 3, "none", { E("damage", 9, "all") }, { harmful = true })

@@ -220,6 +220,12 @@ local function Want(name)
 end
 
 if Want("camp") then Snap("camp") end
+-- The Winter Veil bounty's page (the decorated tree in the camp, in season).
+if Want("mc_winterveil") then
+    mc.overlay:Show("winterveil")
+    Snap("mc_winterveil")
+    mc.overlay:Hide()
+end
 if Want("fxgallery") then
     mc:BuildFxGallery()
     mc:OpenFxGallery()

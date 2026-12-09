@@ -567,6 +567,70 @@ test("a full bounty run reaches an end", function()
     end
 end)
 
+test("the winter veil bounty: only in season, never heroic, levelled to the party", function()
+    local Seasonal = MC.Seasonal
+    local season = ns.IsWinterVeil
+    local zone = MC.Zones.winterveil
+    assert(MC.Enemies[zone.boss] and MC.Enemies[zone.boss].boss, "the greench is a boss")
+    for _, e in ipairs(zone.pool) do assert(MC.Enemies[e], "pool " .. e) end
+    for _, e in ipairs(zone.adds) do assert(MC.Enemies[e], "add " .. e) end
+    for _, m in ipairs(zone.loot) do assert(MC.Mercs[m], "loot " .. m) end
+    for _, zid in ipairs(MC.ZONE_ORDER) do assert(zid ~= "winterveil", "not among the zones to clear") end
+
+    ns.IsWinterVeil = function() return false end
+    local store = NewStore()
+    assert(not Bounty.NewRun(store, "winterveil", false, 1), "closed out of season")
+    eq(Seasonal.Current(), nil)
+    ns.IsWinterVeil = function() return true end
+    eq(Seasonal.Current(), "winterveil")
+    assert(not Bounty.NewRun(store, "winterveil", true, 1), "no heroic mode")
+    for _, id in ipairs(store.party) do store.mercs[id].level = 30 end
+    local run = Bounty.NewRun(store, "winterveil", false, 7)
+    assert(run, "open in season")
+    eq(zone.min, 28)
+    eq(zone.max, 34)
+    eq(run.scale[1], 28)
+    -- A later party level does not change a running bounty's levels.
+    for _, id in ipairs(store.party) do store.mercs[id].level = 50 end
+    zone.min, zone.max = 1, 10
+    Seasonal.Restore(store)
+    eq(zone.min, 28)
+    eq(zone.max, 34)
+    store.run = nil
+
+    -- A whole run, from level 1 (the levels never fall below 1).
+    store = NewStore()
+    run = Bounty.NewRun(store, "winterveil", false, 11)
+    eq(zone.min, 1)
+    eq(zone.max, 5)
+    local guard = 0
+    while guard < 300 do
+        guard = guard + 1
+        local phase = run.phase
+        if phase == "map" then
+            local choice = Bounty.Choices(run)[1]
+            Bounty.Travel(store, run, choice.layer, choice.index)
+        elseif phase == "battle" then
+            AutoBattle(run.battle)
+            Bounty.AfterBattle(store, run)
+        elseif phase == "treasure" then
+            Bounty.ChooseTreasure(store, run, 1)
+        elseif phase == "healer" then
+            Bounty.Revive(run, Bounty.DeadMembers(run)[1])
+        elseif phase == "stranger" then
+            Bounty.Stranger(run, 1)
+        else
+            break
+        end
+    end
+    assert(run.phase == "complete" or run.phase == "lost", "ended in " .. run.phase)
+    if run.phase == "complete" then
+        eq(Bounty.ZoneState(store, "winterveil").normal, 1)
+        assert(run.rewards.coins.magni and run.rewards.coins.magni > 0, "festive coins")
+    end
+    ns.IsWinterVeil = season
+end)
+
 test("treasures only go where they help", function()
     local store = NewStore()
     -- Benedictus deals only holy damage.

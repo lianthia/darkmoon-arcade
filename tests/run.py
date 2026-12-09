@@ -39,6 +39,7 @@ def main() -> int:
         "Games/Mercenaries/Enchanting.lua",
         "Games/Mercenaries/Quests.lua",
         "Games/Mercenaries/Dungeons.lua",
+        "Games/Mercenaries/Seasonal.lua",
         "Games/BridgeArchitect/Physics.lua",
         "Games/BridgeArchitect/Levels.lua",
     ):

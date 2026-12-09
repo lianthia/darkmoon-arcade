@@ -575,6 +575,9 @@ assert(results.murloc > 0 and results.flappy > 0 and results.jewels > 0 and resu
 do
     SlashCmdList.DARKMOONARCADE("lanternleap")
     local ll = Window.activeGame
+    -- Random clicks earlier may have left it on another page.
+    ll:ResetRun()
+    ll.overlay:Show("menu")
     assert(ll and ll.id == "lanternleap" and ll.overlay.current == "menu", "lantern leap: the menu")
     local settings = ns.Arcade.Settings(ll)
     settings.theme = "winter"
@@ -978,6 +981,28 @@ do
     -- The test's own error is not one of the addon's.
     DarkmoonArcadeDB.errors = nil
     for i = #printed, printedBefore + 1, -1 do table.remove(printed, i) end
+end
+-- Winter Veil: the camp's decorations and tree only in season; the tree's page starts the bounty.
+do
+    local season = ns.IsWinterVeil
+    ns.IsWinterVeil = function() return false end
+    mc:Route()
+    assert(mc.view == "camp" and not mc.seasonDeco._shown, "winter veil: no decorations out of season")
+    ns.IsWinterVeil = function() return true end
+    mc:RefreshCamp()
+    assert(mc.seasonDeco._shown and mc.seasonSpot._shown, "winter veil: the festive camp and its tree")
+    mc.seasonSpot._scripts.OnClick(mc.seasonSpot)
+    assert(mc.overlay.current == "winterveil", "winter veil: the bounty's page")
+    mc.seasonStart._scripts.OnClick(mc.seasonStart)
+    assert(store.run and store.run.zone == "winterveil" and store.run.scale, "winter veil: the bounty started")
+    assert(mc.view == "map", "winter veil: on its map")
+    mc:Enter()
+    assert(MC.Zones.winterveil.min == store.run.scale[1], "winter veil: levels kept on entering")
+    mc:AbandonRun()
+    mc.resultClose._scripts.OnClick(mc.resultClose)
+    assert(not store.run and mc.view == "camp", "winter veil: back in camp")
+    ns.IsWinterVeil = season
+    mc:RefreshCamp()
 end
 -- Elwynn is cleared: Hogger fell. Achievements also come afterwards, from the saved progress.
 assert(ns.Achievements.IsDone("mc_hogger"), "hogger achievement")
@@ -1468,6 +1493,9 @@ do
         game:OnFieldUp("LeftButton")
     end
     game.build = P.NewBuild(game.level)
+    -- Random clicks earlier may have left the eraser on or another material chosen.
+    game.erasing = false
+    game:SetMaterial(game.level.materials[1])
     Drag(340, 300, 400, 300)
     assert(#game.build.beams == 1, "bridge: a beam by dragging")
     Drag(400, 300, 520, 300) -- too long: pulled back to 4 m

@@ -1419,3 +1419,27 @@ MC_ACH_RAID_UBRS	Ascendido
 MC_ACH_RAID_UBRS_DESC	Conquista la Cumbre de Roca Negra Superior.
 MC_ACH_RAID_UBRS_HEROIC	Azote de la Horda Oscura
 MC_ACH_RAID_UBRS_HEROIC_DESC	Conquista la Cumbre de Roca Negra Superior en modo heroico.
+MC_Z_winterveil	Festival de Invierno: Montañas de Alterac
+MC_WV_TITLE	Recompensa del Festival de Invierno
+MC_WV_SUB	Solo hasta el 6 de enero
+MC_WV_RUNNING	En camino
+MC_WV_TEXT	Grinch el Abominable ha robado los regalos del Festival de Invierno y se esconde en las nevadas Montañas de Alterac. ¡Abríos paso entre yetis, wendigos y lobos invernales y devolved los regalos al campamento!
+MC_WV_LEVELS	Enemigos de nivel %d-%d, ajustados a vuestro grupo
+MC_WV_UNTIL	Abierto del 1 de diciembre al 6 de enero, cada año.
+MC_WV_BUSY	Terminad primero vuestra recompensa actual.
+MC_WV_START	Partir
+MC_ACH_WINTERVEIL	Regalos recuperados
+MC_ACH_WINTERVEIL_DESC	Derrota a Grinch el Abominable en la recompensa del Festival de Invierno.
+MC_ACH_WINTERVEIL_FLAWLESS	Una feliz victoria
+MC_ACH_WINTERVEIL_FLAWLESS_DESC	Gana la recompensa del Festival de Invierno sin que caiga ningún mercenario.
+MC_A_greench_1	Zarpazo del Grinch
+MC_A_greench_2	Ráfaga de bolas de nieve
+MC_A_greench_3	Alegría robada
+MC_A_greench_h	Furia festiva
+MC_OPT_ABANDON	Recompensa en curso
+MC_OPT_ABANDON_TIP	Termina la recompensa en curso, incluso en mitad de un combate, por si se queda bloqueada. La experiencia ya ganada se conserva.
+MC_OPT_RESET	Progreso
+MC_RESET	Reiniciar Mercenaries
+MC_OPT_RESET_TIP	Empieza Mercenaries de nuevo: mercenarios, niveles, monedas, objetos y la recompensa en curso. Tus opciones, logros y mejores puntuaciones se conservan.
+MC_RESET_TEXT	¿Reiniciar Mercenaries?\nSe borrarán los mercenarios, niveles, monedas, objetos y la recompensa en curso. No se puede deshacer.
+MC_RESET_DONE	Mercenaries se ha reiniciado.

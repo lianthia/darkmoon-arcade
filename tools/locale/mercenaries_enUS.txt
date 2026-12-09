@@ -1419,3 +1419,27 @@ MC_ACH_RAID_UBRS	Ascended
 MC_ACH_RAID_UBRS_DESC	Conquer Upper Blackrock Spire.
 MC_ACH_RAID_UBRS_HEROIC	Bane of the Dark Horde
 MC_ACH_RAID_UBRS_HEROIC_DESC	Conquer Upper Blackrock Spire in heroic mode.
+MC_Z_winterveil	Winter Veil: Alterac Mountains
+MC_WV_TITLE	Winter Veil Bounty
+MC_WV_SUB	Only until January 6
+MC_WV_RUNNING	Under way
+MC_WV_TEXT	The Abominable Greench has stolen the Winter Veil gifts and hides in the snowy Alterac Mountains. Fight your way through yetis, wendigos and winter wolves and bring the gifts back to the camp!
+MC_WV_LEVELS	Foes of level %d-%d, matched to your party
+MC_WV_UNTIL	Open from December 1 to January 6 - every year.
+MC_WV_BUSY	Finish your current bounty first.
+MC_WV_START	Set out
+MC_ACH_WINTERVEIL	Gifts Returned
+MC_ACH_WINTERVEIL_DESC	Defeat the Abominable Greench in the Winter Veil bounty.
+MC_ACH_WINTERVEIL_FLAWLESS	A Merry Victory
+MC_ACH_WINTERVEIL_FLAWLESS_DESC	Win the Winter Veil bounty without a mercenary falling.
+MC_A_greench_1	Greench Swipe
+MC_A_greench_2	Snowball Volley
+MC_A_greench_3	Stolen Cheer
+MC_A_greench_h	Holiday Rage
+MC_OPT_ABANDON	Running bounty
+MC_OPT_ABANDON_TIP	Ends the running bounty, also in the middle of a fight - for when it got stuck. Experience already earned stays.
+MC_OPT_RESET	Progress
+MC_RESET	Reset Mercenaries
+MC_OPT_RESET_TIP	Starts Mercenaries over: mercenaries, levels, coins, items and the running bounty. Your options, achievements and high scores stay.
+MC_RESET_TEXT	Reset Mercenaries?\nMercenaries, levels, coins, items and the running bounty are deleted. This cannot be undone.
+MC_RESET_DONE	Mercenaries has been reset.

@@ -13,3 +13,10 @@ function ns.SendChat(message, channel, target)
     local send = C_ChatInfo and C_ChatInfo.SendChatMessage or SendChatMessage
     send(message, channel, nil, target)
 end
+
+-- The arcade's Winter Veil season: December 1 to January 6, both included (Lantern Leap's theme,
+-- Mercenaries' seasonal bounty). `t` is a date("*t") table, now when left out.
+function ns.IsWinterVeil(t)
+    t = t or date("*t")
+    return t.month == 12 or (t.month == 1 and t.day <= 6)
+end

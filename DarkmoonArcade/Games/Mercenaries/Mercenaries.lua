@@ -127,6 +127,8 @@ Achievements.Register("mercenaries", {
     { id = "mc_heroic_flawless", nameKey = "MC_ACH_HEROIC_FLAWLESS", descKey = "MC_ACH_HEROIC_FLAWLESS_DESC", icon = "Interface\\Icons\\Spell_Holy_SealOfProtection" },
     { id = "mc_raid_ubrs", nameKey = "MC_ACH_RAID_UBRS", descKey = "MC_ACH_RAID_UBRS_DESC", icon = "Interface\\Icons\\INV_Misc_Head_Dragon_Black" },
     { id = "mc_raid_ubrs_heroic", nameKey = "MC_ACH_RAID_UBRS_HEROIC", descKey = "MC_ACH_RAID_UBRS_HEROIC_DESC", icon = "Interface\\Icons\\INV_Misc_Head_Dragon_01" },
+    { id = "mc_winterveil", nameKey = "MC_ACH_WINTERVEIL", descKey = "MC_ACH_WINTERVEIL_DESC", icon = "Interface\\Icons\\INV_Holiday_Christmas_Present_01" },
+    { id = "mc_winterveil_flawless", nameKey = "MC_ACH_WINTERVEIL_FLAWLESS", descKey = "MC_ACH_WINTERVEIL_FLAWLESS_DESC", icon = "Interface\\Icons\\INV_Holiday_Christmas_Present_02" },
 })
 local STARTING_ZONES = { "elwynn", "dunmorogh", "tirisfal", "teldrassil", "durotar", "mulgore", "zephras" }
 
@@ -168,6 +170,7 @@ function Module:Build(container)
 
     self.views = {}
     self:BuildCamp()
+    self:BuildSeasonal()
     self:BuildTravel()
     self:BuildCollection()
     self:BuildRoadmap()
@@ -353,6 +356,11 @@ function Module:OnBountyComplete(run, survivors)
         if flawless then Achievements.Unlock("mc_heroic_flawless") end
     end
     -- The raid conquered (and its heroic mode).
+    -- The Winter Veil bounty: the Abominable Greench beaten (and with no one fallen).
+    if run.zone == "winterveil" then
+        Achievements.Unlock("mc_winterveil")
+        if flawless then Achievements.Unlock("mc_winterveil_flawless") end
+    end
     if run.zone == "ubrs" then
         Achievements.Unlock("mc_raid_ubrs")
         if run.heroic then Achievements.Unlock("mc_raid_ubrs_heroic") end
@@ -910,6 +918,8 @@ function Module:ShowHelp()
 end
 
 function Module:Enter()
+    -- A seasonal run keeps the levels it started with.
+    MC.Seasonal.Restore(self:Store())
     -- A saved run that waits for something the player can't answer goes back to the map.
     if Bounty.Repair(self:Store()) then self:StopPlayback() end
     -- Also grants achievements earned before they existed.

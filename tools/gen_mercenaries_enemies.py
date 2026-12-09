@@ -294,6 +294,11 @@ ENEMIES = {
     "blighted_horror": ("Blighted Horror", "protector", "undead", 1.2, ["e_plague", "e_slam"]),
     "skeletal_berserker": ("Skeletal Berserker", "fighter", "undead", 1.0, ["e_cleave", "e_enrage"]),
     "thuzadin_necromancer": ("Thuzadin Necromancer", "caster", "undead", 1.0, ["e_shadowbolt", "e_volley"]),
+    # Winter Veil (the seasonal bounty in the Alterac Mountains, Seasonal.lua)
+    "alterac_yeti": ("Alterac Yeti", "protector", "beast", 1.15, ["e_slam", "e_thunderclap"]),
+    "cave_yeti": ("Cave Yeti", "fighter", "beast", 1.0, ["e_claw", "e_enrage"]),
+    "wendigo": ("Wendigo", "protector", "beast", 1.1, ["e_claw", "e_guard"]),
+    "winter_wolf": ("Winter Wolf", "fighter", "beast", 0.9, ["e_bite", "e_howl"]),
     # Winterspring
     "winterfall_ursa": ("Winterfall Ursa", "protector", "furbolg", 1.1, ["e_claw", "e_guard"]),
     "winterfall_shaman": ("Winterfall Shaman", "caster", "furbolg", 1.0, ["e_lightning", "e_heal"]),
@@ -853,6 +858,7 @@ BOSSES = {
     "gandling": ("Darkmaster Gandling", "caster", "human", 230, 8),
     "rivendare": ("Baron Rivendare", "fighter", "undead", 280, 12),
     "winterfall": ("High Chief Winterfall", "fighter", "furbolg", 240, 11),
+    "greench": ("The Abominable Greench", "protector", "giant", 250, 10),
     "cthun": ("C'Thun", "caster", "old god", 340, 10),
     "archimonde": ("Echo of Archimonde", "caster", "demon", 320, 10),
 }

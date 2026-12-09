@@ -9,6 +9,13 @@ function ns.AddStrings(language, values)
 end
 
 ns.AddStrings("enUS", {
+    NEWS_171_HEADLINE = "Mercenaries: Winter Veil",
+    NEWS_171_1_TITLE = "The Winter Veil bounty",
+    NEWS_171_1_TEXT = "The Abominable Greench has stolen the Winter Veil gifts! A seasonal bounty leads through the snowy Alterac Mountains - its foes match your party's level, so every party can join in. Open from December 1 to January 6, every year.",
+    NEWS_171_2_TITLE = "A festive camp",
+    NEWS_171_2_TEXT = "During Winter Veil the camp wears garlands and snow, and a decorated tree with gifts stands by the path: it starts the bounty.",
+    NEWS_171_3_TITLE = "Two achievements",
+    NEWS_171_3_TEXT = "Defeat the Greench - and win the Winter Veil bounty without a mercenary falling.",
     NEWS_170_HEADLINE = "New game: Lantern Leap",
     NEWS_170_1_TITLE = "Lantern Leap",
     NEWS_170_1_TEXT = "A little whelp leaps from lantern to lantern into the night sky over the Moonglade. Every lantern throws it higher and is worth more than the last; a firework rocket doubles your score. With high scores, guild records and 12 achievements.",
@@ -306,6 +313,13 @@ ns.AddStrings("enUS", {
 })
 
 ns.AddStrings("deDE", {
+    NEWS_171_HEADLINE = "Mercenaries: Winterhauch",
+    NEWS_171_1_TITLE = "Das Winterhauch-Kopfgeld",
+    NEWS_171_1_TEXT = "Der monströse Griesgram hat die Winterhauchgeschenke gestohlen! Ein Saison-Kopfgeld führt durch das verschneite Alteracgebirge – die Gegner passen sich der Stufe eurer Gruppe an, so kann jede Gruppe mitmachen. Geöffnet vom 1. Dezember bis 6. Januar, jedes Jahr.",
+    NEWS_171_2_TITLE = "Ein festliches Lager",
+    NEWS_171_2_TEXT = "Zum Winterhauchfest trägt das Lager Girlanden und Schnee, und am Weg steht ein geschmückter Baum mit Geschenken: Er startet das Kopfgeld.",
+    NEWS_171_3_TITLE = "Zwei Erfolge",
+    NEWS_171_3_TEXT = "Besiege den Griesgram – und gewinne das Winterhauch-Kopfgeld, ohne dass ein Söldner fällt.",
     NEWS_170_HEADLINE = "Neues Spiel: Lantern Leap",
     NEWS_170_1_TITLE = "Lantern Leap",
     NEWS_170_1_TEXT = "Ein kleiner Welpe springt von Laterne zu Laterne in den Nachthimmel über der Mondlichtung. Jede Laterne wirft ihn höher und bringt mehr Punkte als die vorige; eine Feuerwerksrakete verdoppelt deine Punkte. Mit Bestenliste, Gildenrekorden und 12 Erfolgen.",
@@ -600,6 +614,13 @@ ns.AddStrings("deDE", {
 })
 
 ns.AddStrings("frFR", {
+    NEWS_171_HEADLINE = "Mercenaries : Voile d'hiver",
+    NEWS_171_1_TITLE = "La prime du Voile d'hiver",
+    NEWS_171_1_TEXT = "L'abominable Grinche a volé les cadeaux du Voile d'hiver ! Une prime saisonnière traverse les montagnes enneigées d'Alterac – ses ennemis s'adaptent au niveau de votre groupe, chaque groupe peut donc y participer. Ouverte du 1er décembre au 6 janvier, chaque année.",
+    NEWS_171_2_TITLE = "Un camp en fête",
+    NEWS_171_2_TEXT = "Pendant le Voile d'hiver, le camp se pare de guirlandes et de neige, et un sapin décoré entouré de cadeaux se dresse près du chemin : il lance la prime.",
+    NEWS_171_3_TITLE = "Deux hauts faits",
+    NEWS_171_3_TEXT = "Vainquez le Grinche – et remportez la prime du Voile d'hiver sans qu'aucun mercenaire ne tombe.",
     NEWS_170_HEADLINE = "Nouveau jeu : Lantern Leap",
     NEWS_170_1_TITLE = "Lantern Leap",
     NEWS_170_1_TEXT = "Un petit dragonnet bondit de lanterne en lanterne dans le ciel nocturne au-dessus de Reflet-de-Lune. Chaque lanterne le lance plus haut et rapporte plus que la précédente ; une fusée de feu d'artifice double votre score. Avec meilleurs scores, records de guilde et 12 hauts faits.",
@@ -890,6 +911,13 @@ ns.AddStrings("frFR", {
 })
 
 ns.AddStrings("esES", {
+    NEWS_171_HEADLINE = "Mercenaries: Festival de Invierno",
+    NEWS_171_1_TITLE = "La recompensa del Festival de Invierno",
+    NEWS_171_1_TEXT = "¡Grinch el Abominable ha robado los regalos del Festival de Invierno! Una recompensa de temporada recorre las nevadas Montañas de Alterac: sus enemigos se ajustan al nivel de vuestro grupo, así que cualquier grupo puede participar. Abierta del 1 de diciembre al 6 de enero, cada año.",
+    NEWS_171_2_TITLE = "Un campamento festivo",
+    NEWS_171_2_TEXT = "Durante el Festival de Invierno el campamento se viste de guirnaldas y nieve, y junto al camino hay un árbol adornado con regalos: inicia la recompensa.",
+    NEWS_171_3_TITLE = "Dos logros",
+    NEWS_171_3_TEXT = "Derrota al Grinch y gana la recompensa del Festival de Invierno sin que caiga ningún mercenario.",
     NEWS_170_HEADLINE = "Nuevo juego: Lantern Leap",
     NEWS_170_1_TITLE = "Lantern Leap",
     NEWS_170_1_TEXT = "Un pequeño vástago salta de farol en farol hacia el cielo nocturno sobre Claro de la Luna. Cada farol lo lanza más alto y vale más que el anterior; un cohete de fuegos artificiales duplica tus puntos. Con mejores puntuaciones, récords de hermandad y 12 logros.",
@@ -1180,6 +1208,13 @@ ns.AddStrings("esES", {
 })
 
 ns.AddStrings("ruRU", {
+    NEWS_171_HEADLINE = "Mercenaries: Зимний покров",
+    NEWS_171_1_TITLE = "Награда Зимнего покрова",
+    NEWS_171_1_TEXT = "Омерзительный Гринч украл подарки Зимнего покрова! Сезонная награда ведёт через заснеженные Альтеракские горы – противники подстраиваются под уровень вашей группы, так что участвовать может каждый. Открыта с 1 декабря по 6 января, каждый год.",
+    NEWS_171_2_TITLE = "Праздничный лагерь",
+    NEWS_171_2_TEXT = "На Зимний покров лагерь украшают гирлянды и снег, а у дороги стоит наряженная ёлка с подарками: она открывает награду.",
+    NEWS_171_3_TITLE = "Два достижения",
+    NEWS_171_3_TEXT = "Победите Гринча – и выиграйте награду Зимнего покрова, не потеряв ни одного наёмника.",
     NEWS_170_HEADLINE = "Новая игра: Lantern Leap",
     NEWS_170_1_TITLE = "Lantern Leap",
     NEWS_170_1_TEXT = "Маленький дракончик прыгает с фонаря на фонарь в ночное небо над Лунной поляной. Каждый фонарь подбрасывает его выше и приносит больше очков, чем предыдущий; фейерверк удваивает счёт. С таблицей рекордов, рекордами гильдии и 12 достижениями.",
@@ -1471,6 +1506,13 @@ ns.AddStrings("ruRU", {
 })
 
 ns.AddStrings("zhCN", {
+    NEWS_171_HEADLINE = "Mercenaries：冬幕节",
+    NEWS_171_1_TITLE = "冬幕节悬赏",
+    NEWS_171_1_TEXT = "格林奇偷走了冬幕节的礼物！季节悬赏带你穿越白雪皑皑的奥特兰克山脉——敌人等级会匹配你的队伍，任何队伍都能参加。每年 12 月 1 日至 1 月 6 日开放。",
+    NEWS_171_2_TITLE = "节日营地",
+    NEWS_171_2_TEXT = "冬幕节期间，营地挂满彩带、飘着雪花，路边立着一棵挂满礼物的冬幕节树：点击它即可开始悬赏。",
+    NEWS_171_3_TITLE = "两项成就",
+    NEWS_171_3_TEXT = "击败格林奇——并在没有佣兵倒下的情况下赢得冬幕节悬赏。",
     NEWS_170_HEADLINE = "新游戏：Lantern Leap",
     NEWS_170_1_TITLE = "Lantern Leap",
     NEWS_170_1_TEXT = "一只小雏龙在月光林地的夜空中从一盏灯笼跳向另一盏。每盏灯笼都把它抛得更高，分数也比上一盏更多；烟花火箭可让分数翻倍。附带排行榜、公会纪录和 12 项成就。",

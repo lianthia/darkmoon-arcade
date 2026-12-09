@@ -1419,3 +1419,27 @@ MC_ACH_RAID_UBRS	Ascension
 MC_ACH_RAID_UBRS_DESC	Conquérir le Pic Blackrock supérieur.
 MC_ACH_RAID_UBRS_HEROIC	Fléau de la Horde noire
 MC_ACH_RAID_UBRS_HEROIC_DESC	Conquérir le Pic Blackrock supérieur en mode héroïque.
+MC_Z_winterveil	Voile d'hiver : montagnes d'Alterac
+MC_WV_TITLE	Prime du Voile d'hiver
+MC_WV_SUB	Seulement jusqu'au 6 janvier
+MC_WV_RUNNING	En route
+MC_WV_TEXT	L'abominable Grinche a volé les cadeaux du Voile d'hiver et se cache dans les montagnes enneigées d'Alterac. Frayez-vous un chemin parmi les yétis, les wendigos et les loups d'hiver et ramenez les cadeaux au camp !
+MC_WV_LEVELS	Ennemis de niveau %d-%d, adaptés à votre groupe
+MC_WV_UNTIL	Ouvert du 1er décembre au 6 janvier - chaque année.
+MC_WV_BUSY	Terminez d'abord votre prime en cours.
+MC_WV_START	En route
+MC_ACH_WINTERVEIL	Cadeaux récupérés
+MC_ACH_WINTERVEIL_DESC	Vainquez l'abominable Grinche dans la prime du Voile d'hiver.
+MC_ACH_WINTERVEIL_FLAWLESS	Joyeuse victoire
+MC_ACH_WINTERVEIL_FLAWLESS_DESC	Remportez la prime du Voile d'hiver sans qu'aucun mercenaire ne tombe.
+MC_A_greench_1	Coup du Grinche
+MC_A_greench_2	Salve de boules de neige
+MC_A_greench_3	Joie volée
+MC_A_greench_h	Rage des fêtes
+MC_OPT_ABANDON	Prime en cours
+MC_OPT_ABANDON_TIP	Termine la prime en cours, même en plein combat – au cas où elle serait bloquée. L'expérience déjà gagnée est conservée.
+MC_OPT_RESET	Progression
+MC_RESET	Réinitialiser Mercenaries
+MC_OPT_RESET_TIP	Recommence Mercenaries depuis le début : mercenaires, niveaux, pièces, objets et la prime en cours. Vos options, hauts faits et meilleurs scores sont conservés.
+MC_RESET_TEXT	Réinitialiser Mercenaries ?\nLes mercenaires, niveaux, pièces, objets et la prime en cours seront supprimés. Cette action est irréversible.
+MC_RESET_DONE	Mercenaries a été réinitialisé.
