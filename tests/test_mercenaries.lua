@@ -627,6 +627,60 @@ test("the winter veil bounty: only in season, never heroic, levelled to the part
     if run.phase == "complete" then
         eq(Bounty.ZoneState(store, "winterveil").normal, 1)
         assert(run.rewards.coins.magni and run.rewards.coins.magni > 0, "festive coins")
+        -- The season's first win always brings a festive item.
+        local found = run.itemsFound and run.itemsFound[1]
+        assert(found and MC.Items[found] and MC.Items[found].seasonal == "winterveil", "a winter veil item")
+        eq(Bounty.PendingItem(store), found)
+    end
+    ns.IsWinterVeil = season
+end)
+
+test("winter veil loot: always on the season's first win, then sometimes; January counts to December", function()
+    local Seasonal = MC.Seasonal
+    eq(Seasonal.SeasonKey({ year = 2026, month = 12, day = 24 }), 2026)
+    eq(Seasonal.SeasonKey({ year = 2027, month = 1, day = 5 }), 2026)
+    local store = NewStore()
+    local run = { rng = Combat.Seed(3) }
+    Seasonal.Loot(store, run)
+    eq(#run.itemsFound, 1, "first win")
+    -- One random source over many wins, as in a running game.
+    local drops, r = 0, { rng = Combat.Seed(77) }
+    for _ = 1, 200 do
+        r.itemsFound = nil
+        Seasonal.Loot(store, r)
+        if r.itemsFound then drops = drops + 1 end
+    end
+    assert(drops > 40 and drops < 110, "later wins drop sometimes: " .. drops)
+    for _, id in ipairs(Seasonal.LOOT) do
+        local item = MC.Items[id]
+        assert(item and MC.ItemPoints(item) <= MC.ITEM_BUDGET[item.rarity], "item " .. id .. " within its budget")
+    end
+end)
+
+test("the winter veil gift: offered only there, unwrapped into a treat", function()
+    local Seasonal = MC.Seasonal
+    local season = ns.IsWinterVeil
+    ns.IsWinterVeil = function() return true end
+    local store = NewStore()
+    local run = Bounty.NewRun(store, "winterveil", false, 21)
+    local gifts = 0
+    for i = 1, 100 do
+        local options = Bounty.RollTreasures(store, run, 1, false, 3)
+        if options[3] == "wv_gift" then gifts = gifts + 1 end
+        for j = 1, 2 do assert(options[j] ~= "wv_gift", "the gift takes the last place only") end
+    end
+    assert(gifts > 25 and gifts < 75, "about half of the offers: " .. gifts)
+    run.phase, run.offer = "treasure", { kind = "treasure", member = 1, options = { "might", "vigor", "wv_gift" } }
+    assert(Bounty.ChooseTreasure(store, run, 3), "chosen")
+    local got = run.party[1].treasures[#run.party[1].treasures]
+    local isTreat = false
+    for _, id in ipairs(Seasonal.GIFTS) do isTreat = isTreat or got == id end
+    assert(isTreat and run.giftOpened == got, "unwrapped: " .. tostring(got))
+    store.run = nil
+    -- Elsewhere no gifts.
+    local other = Bounty.NewRun(store, "elwynn", false, 5)
+    for i = 1, 50 do
+        for _, id in ipairs(Bounty.RollTreasures(store, other, 1, false, 3)) do assert(id ~= "wv_gift", "no gift in elwynn") end
     end
     ns.IsWinterVeil = season
 end)

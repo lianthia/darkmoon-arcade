@@ -2,6 +2,16 @@ local _, ns = ...
 
 -- English and German so far; the other languages fall back to English until the full release.
 ns.AddStrings("enUS", {
+    MC_T_wv_gift = "Winter Veil Gift",
+    MC_T_wv_gift_DESC = "What's inside? A festive treat - you will see once it's unwrapped.",
+    MC_T_wv_cookie = "Gingerbread Cookie",
+    MC_T_wv_cider = "Hot Apple Cider",
+    MC_T_wv_ale = "Greatfather's Winter Ale",
+    MC_T_wv_mistletoe = "Mistletoe",
+    MC_WV_GIFT_OPENED = "Unwrapped: %s!",
+    MC_I_21524 = "Red Winter Hat",
+    MC_I_21525 = "Green Winter Hat",
+    MC_I_21328 = "Wand of Holiday Cheer",
     MC_Z_winterveil = "Winter Veil: Alterac Mountains",
     MC_WV_TITLE = "Winter Veil Bounty",
     MC_WV_SUB = "Only until January 6",
@@ -1552,6 +1562,16 @@ ns.AddStrings("enUS", {
 })
 
 ns.AddStrings("deDE", {
+    MC_T_wv_gift = "Winterhauchgeschenk",
+    MC_T_wv_gift_DESC = "Was steckt drin? Eine Festtagsleckerei – das zeigt sich beim Auspacken.",
+    MC_T_wv_cookie = "Lebkuchen",
+    MC_T_wv_cider = "Heißer Apfelwein",
+    MC_T_wv_ale = "Winterbräu des Altvaters",
+    MC_T_wv_mistletoe = "Mistelzweig",
+    MC_WV_GIFT_OPENED = "Ausgepackt: %s!",
+    MC_I_21524 = "Rote Wintermütze",
+    MC_I_21525 = "Grüne Wintermütze",
+    MC_I_21328 = "Zauberstab der Festtagsfreude",
     MC_Z_winterveil = "Winterhauch: Alteracgebirge",
     MC_WV_TITLE = "Winterhauch-Kopfgeld",
     MC_WV_SUB = "Nur bis zum 6. Januar",

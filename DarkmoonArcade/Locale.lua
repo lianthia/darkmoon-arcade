@@ -9,6 +9,8 @@ function ns.AddStrings(language, values)
 end
 
 ns.AddStrings("enUS", {
+    NEWS_171_4_TITLE = "Festive loot",
+    NEWS_171_4_TEXT = "The Greench carries the Red and the Green Winter Hat and the Wand of Holiday Cheer - your first win each season always brings one. On the way, Winter Veil gifts hide among the treasures: gingerbread, cider, winter ale or mistletoe.",
     NEWS_171_HEADLINE = "Mercenaries: Winter Veil",
     NEWS_171_1_TITLE = "The Winter Veil bounty",
     NEWS_171_1_TEXT = "The Abominable Greench has stolen the Winter Veil gifts! A seasonal bounty leads through the snowy Alterac Mountains - its foes match your party's level, so every party can join in. Open from December 1 to January 6, every year.",
@@ -313,6 +315,8 @@ ns.AddStrings("enUS", {
 })
 
 ns.AddStrings("deDE", {
+    NEWS_171_4_TITLE = "Festtagsbeute",
+    NEWS_171_4_TEXT = "Der Griesgram trägt die Rote und die Grüne Wintermütze und den Zauberstab der Festtagsfreude bei sich – euer erster Sieg jeder Saison bringt sicher einen davon. Unterwegs stecken Winterhauchgeschenke zwischen den Schätzen: Lebkuchen, Apfelwein, Winterbräu oder Mistelzweig.",
     NEWS_171_HEADLINE = "Mercenaries: Winterhauch",
     NEWS_171_1_TITLE = "Das Winterhauch-Kopfgeld",
     NEWS_171_1_TEXT = "Der monströse Griesgram hat die Winterhauchgeschenke gestohlen! Ein Saison-Kopfgeld führt durch das verschneite Alteracgebirge – die Gegner passen sich der Stufe eurer Gruppe an, so kann jede Gruppe mitmachen. Geöffnet vom 1. Dezember bis 6. Januar, jedes Jahr.",
@@ -614,6 +618,8 @@ ns.AddStrings("deDE", {
 })
 
 ns.AddStrings("frFR", {
+    NEWS_171_4_TITLE = "Butin de fête",
+    NEWS_171_4_TEXT = "Le Grinche porte le Chapeau d'hiver rouge, le Chapeau d'hiver vert et la Baguette de liesse festive – votre première victoire de chaque saison en rapporte toujours un. En chemin, des cadeaux du Voile d'hiver se cachent parmi les trésors : pain d'épice, cidre, bière d'hiver ou gui.",
     NEWS_171_HEADLINE = "Mercenaries : Voile d'hiver",
     NEWS_171_1_TITLE = "La prime du Voile d'hiver",
     NEWS_171_1_TEXT = "L'abominable Grinche a volé les cadeaux du Voile d'hiver ! Une prime saisonnière traverse les montagnes enneigées d'Alterac – ses ennemis s'adaptent au niveau de votre groupe, chaque groupe peut donc y participer. Ouverte du 1er décembre au 6 janvier, chaque année.",
@@ -911,6 +917,8 @@ ns.AddStrings("frFR", {
 })
 
 ns.AddStrings("esES", {
+    NEWS_171_4_TITLE = "Botín festivo",
+    NEWS_171_4_TEXT = "El Grinch lleva el Sombrero de invierno rojo, el verde y la Varita de Felicidad del recreo: vuestra primera victoria de cada temporada siempre trae uno. Por el camino, regalos del Festival de Invierno se esconden entre los tesoros: galletas de jengibre, sidra, cerveza invernal o muérdago.",
     NEWS_171_HEADLINE = "Mercenaries: Festival de Invierno",
     NEWS_171_1_TITLE = "La recompensa del Festival de Invierno",
     NEWS_171_1_TEXT = "¡Grinch el Abominable ha robado los regalos del Festival de Invierno! Una recompensa de temporada recorre las nevadas Montañas de Alterac: sus enemigos se ajustan al nivel de vuestro grupo, así que cualquier grupo puede participar. Abierta del 1 de diciembre al 6 de enero, cada año.",
@@ -1208,6 +1216,8 @@ ns.AddStrings("esES", {
 })
 
 ns.AddStrings("ruRU", {
+    NEWS_171_4_TITLE = "Праздничная добыча",
+    NEWS_171_4_TEXT = "У Гринча с собой красный и зеленый новогодние колпаки и Жезл праздничного веселья – первая победа каждого сезона всегда приносит одну из этих вещей. По пути среди сокровищ прячутся подарки Зимнего покрова: имбирное печенье, сидр, зимний эль или омела.",
     NEWS_171_HEADLINE = "Mercenaries: Зимний покров",
     NEWS_171_1_TITLE = "Награда Зимнего покрова",
     NEWS_171_1_TEXT = "Омерзительный Гринч украл подарки Зимнего покрова! Сезонная награда ведёт через заснеженные Альтеракские горы – противники подстраиваются под уровень вашей группы, так что участвовать может каждый. Открыта с 1 декабря по 6 января, каждый год.",
@@ -1506,6 +1516,8 @@ ns.AddStrings("ruRU", {
 })
 
 ns.AddStrings("zhCN", {
+    NEWS_171_4_TITLE = "节日战利品",
+    NEWS_171_4_TEXT = "格林奇身上带着红色冬帽、绿色冬帽和节日魔杖——每个季节的首胜必定获得其中一件。途中，冬幕节礼物藏在宝藏之间：姜饼、苹果酒、冬季麦酒或槲寄生。",
     NEWS_171_HEADLINE = "Mercenaries：冬幕节",
     NEWS_171_1_TITLE = "冬幕节悬赏",
     NEWS_171_1_TEXT = "格林奇偷走了冬幕节的礼物！季节悬赏带你穿越白雪皑皑的奥特兰克山脉——敌人等级会匹配你的队伍，任何队伍都能参加。每年 12 月 1 日至 1 月 6 日开放。",

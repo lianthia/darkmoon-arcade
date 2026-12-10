@@ -593,6 +593,7 @@ end
 
 function Module:TreasureText(id, mercId)
     local t = MC.Treasures[id]
+    if t.surprise then return L["MC_T_" .. id], L["MC_T_" .. id .. "_DESC"] end
     return L["MC_T_" .. id], Describe.Mods(t.mods, MC.Mercs[mercId] and MC.Mercs[mercId].abilities)
 end
 
@@ -624,6 +625,9 @@ function Module:CreatePages()
             local store = self:Store()
             if Bounty.ChooseTreasure(store, store.run, i) then
                 PlaySound(SOUNDKIT.IG_QUEST_LIST_COMPLETE)
+                -- An unwrapped Winter Veil gift tells what was inside.
+                local treat = store.run and store.run.giftOpened
+                if treat then self:MapEvent(L.MC_WV_GIFT_OPENED:format(L["MC_T_" .. treat])) end
                 self:Route()
             end
         end)

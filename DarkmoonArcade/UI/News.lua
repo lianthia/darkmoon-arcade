@@ -32,6 +32,7 @@ News.VERSIONS = {
             { icon = "INV_Holiday_Christmas_Present_01", key = 1 },
             { icon = "INV_Misc_Lantern_01", key = 2 },
             { icon = "INV_Holiday_Christmas_Present_02", key = 3 },
+            { icon = "INV_Helmet_67", key = 4 },
         },
     },
     {

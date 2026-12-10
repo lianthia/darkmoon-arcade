@@ -797,6 +797,8 @@ function Bounty.AfterBattle(store, run)
     if node.type == "boss" then
         -- A dungeon's bosses drop loot; only its last one ends the run, the others offer treasures.
         if run.dungeon then MC.Dungeons.Loot(store, run, node) end
+        -- A seasonal boss's own loot (Seasonal.lua).
+        if MC.Zones[run.zone].seasonal and MC.Seasonal then MC.Seasonal.Loot(store, run) end
         local zone = MC.Zones[run.zone]
         if zone.raid then
             run.bossesDown = (run.bossesDown or 0) + 1

@@ -1443,3 +1443,13 @@ MC_RESET	Reset Mercenaries
 MC_OPT_RESET_TIP	Starts Mercenaries over: mercenaries, levels, coins, items and the running bounty. Your options, achievements and high scores stay.
 MC_RESET_TEXT	Reset Mercenaries?\nMercenaries, levels, coins, items and the running bounty are deleted. This cannot be undone.
 MC_RESET_DONE	Mercenaries has been reset.
+MC_T_wv_gift	Winter Veil Gift
+MC_T_wv_gift_DESC	What's inside? A festive treat - you will see once it's unwrapped.
+MC_T_wv_cookie	Gingerbread Cookie
+MC_T_wv_cider	Hot Apple Cider
+MC_T_wv_ale	Greatfather's Winter Ale
+MC_T_wv_mistletoe	Mistletoe
+MC_WV_GIFT_OPENED	Unwrapped: %s!
+MC_I_21524	Red Winter Hat
+MC_I_21525	Green Winter Hat
+MC_I_21328	Wand of Holiday Cheer
