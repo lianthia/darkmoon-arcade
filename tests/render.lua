@@ -90,6 +90,14 @@ end)
 Tab("news_old", function()
     ns.News:Select(#ns.News.VERSIONS)
 end)
+-- Happy New Year: its own window with fireworks (a moment into the show).
+if not RENDER_ONLY or RENDER_ONLY:find("newyear", 1, true) then
+    ns.NewYear:Show(true)
+    for _ = 1, 150 do ns.NewYear:Update(1 / 60) end
+    local items, w, h = RenderDump(ns.NewYear.frame)
+    Shots[#Shots + 1] = { name = "newyear", items = items, w = w, h = h }
+    ns.NewYear.frame:Hide()
+end
 Tab("stats", function() ns.Window:OpenStats() end)
 Tab("stats_mercs", function() ns.StatsView:Select(2) end)
 local function OptionsPage(i)

@@ -27,6 +27,7 @@ UI\Nav.lua
 UI\Hub.lua
 UI\Minimap.lua
 UI\Toast.lua
+UI\NewYear.lua
 UI\News.lua
 UI\Settings.lua
 UI\OptionsView.lua

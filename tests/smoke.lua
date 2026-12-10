@@ -1410,6 +1410,47 @@ DarkmoonArcadeDB.language = "auto"
 Window:ApplyLanguage()
 Window:OpenHub()
 
+-- Happy New Year: January 1 to 3, once per year; the dev window does not count.
+do
+    local NY, realDate = ns.NewYear, date
+    local today
+    date = function(fmt, t)
+        if fmt == "*t" and not t then return today end
+        return realDate(fmt, t)
+    end
+    DarkmoonArcadeDB.newYearShown = nil
+    today = { year = 2026, month = 12, day = 31, hour = 23, min = 59 }
+    NY:Check()
+    assert(not (NY.frame and NY.frame._shown), "new year: not on New Year's Eve")
+    NY:Show(true)
+    assert(NY.frame._shown and DarkmoonArcadeDB.newYearShown == nil, "new year: the test window leaves the year unmarked")
+    Tick(3)
+    assert(#NY.rockets + #NY.sparks > 0, "new year: fireworks")
+    NY.close._scripts.OnClick(NY.close)
+    assert(not NY.frame._shown and #NY.sparks == 0, "new year: closed, fireworks cleared")
+    today = { year = 2027, month = 1, day = 1, hour = 0, min = 5 }
+    NY:Check()
+    assert(NY.frame._shown and DarkmoonArcadeDB.newYearShown == 2027, "new year: shown on January 1")
+    assert(NY.year._text == "2027" and NY.title._text == ns.L.NEWYEAR_TITLE, "new year: the year and the greeting")
+    NY.frame:Hide()
+    today = { year = 2027, month = 1, day = 2, hour = 12, min = 0 }
+    NY:Check()
+    assert(not NY.frame._shown, "new year: only once a year")
+    today = { year = 2027, month = 1, day = 4, hour = 12, min = 0 }
+    assert(not NY.Due(today), "new year: over after January 3")
+    today = { year = 2028, month = 1, day = 3, hour = 22, min = 0 }
+    NY:Check()
+    assert(NY.frame._shown and DarkmoonArcadeDB.newYearShown == 2028, "new year: again next year")
+    NY.frame:Hide()
+    InCombatLockdown = function() return true end
+    DarkmoonArcadeDB.newYearShown = nil
+    NY:Check()
+    assert(not NY.frame._shown, "new year: never in combat")
+    InCombatLockdown = function() return false end
+    date = realDate
+    DarkmoonArcadeDB.newYearShown = nil
+end
+
 -- Statistics: play time, runs and flights were counted; every game has a block.
 Window:OpenStats()
 assert(ns.StatsView.view._shown, "statistics shown")

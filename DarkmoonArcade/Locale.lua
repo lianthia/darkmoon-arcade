@@ -9,6 +9,9 @@ function ns.AddStrings(language, values)
 end
 
 ns.AddStrings("enUS", {
+    NEWYEAR_TITLE = "Happy New Year!",
+    NEWYEAR_TEXT = "Thank you for playing in the Darkmoon Arcade. May the new year bring you lots of fun, high scores and lucky rolls!",
+    NEWYEAR_CLOSE = "On to the new year!",
     NEWS_171_4_TITLE = "Festive loot",
     NEWS_171_4_TEXT = "The Greench carries the Red and the Green Winter Hat and the Wand of Holiday Cheer - your first win each season always brings one. On the way, Winter Veil gifts hide among the treasures: gingerbread, cider, winter ale or mistletoe.",
     NEWS_171_HEADLINE = "Mercenaries: Winter Veil",
@@ -315,6 +318,9 @@ ns.AddStrings("enUS", {
 })
 
 ns.AddStrings("deDE", {
+    NEWYEAR_TITLE = "Frohes neues Jahr!",
+    NEWYEAR_TEXT = "Danke, dass du in der Darkmoon Arcade spielst. Möge dir das neue Jahr viel Spaß, neue Rekorde und glückliche Würfe bringen!",
+    NEWYEAR_CLOSE = "Auf ins neue Jahr!",
     NEWS_171_4_TITLE = "Festtagsbeute",
     NEWS_171_4_TEXT = "Der Griesgram trägt die Rote und die Grüne Wintermütze und den Zauberstab der Festtagsfreude bei sich – euer erster Sieg jeder Saison bringt sicher einen davon. Unterwegs stecken Winterhauchgeschenke zwischen den Schätzen: Lebkuchen, Apfelwein, Winterbräu oder Mistelzweig.",
     NEWS_171_HEADLINE = "Mercenaries: Winterhauch",
@@ -618,6 +624,9 @@ ns.AddStrings("deDE", {
 })
 
 ns.AddStrings("frFR", {
+    NEWYEAR_TITLE = "Bonne année !",
+    NEWYEAR_TEXT = "Merci de jouer à la Darkmoon Arcade. Que la nouvelle année vous apporte plein d'amusement, de records et de chance !",
+    NEWYEAR_CLOSE = "En route vers la nouvelle année !",
     NEWS_171_4_TITLE = "Butin de fête",
     NEWS_171_4_TEXT = "Le Grinche porte le Chapeau d'hiver rouge, le Chapeau d'hiver vert et la Baguette de liesse festive – votre première victoire de chaque saison en rapporte toujours un. En chemin, des cadeaux du Voile d'hiver se cachent parmi les trésors : pain d'épice, cidre, bière d'hiver ou gui.",
     NEWS_171_HEADLINE = "Mercenaries : Voile d'hiver",
@@ -917,6 +926,9 @@ ns.AddStrings("frFR", {
 })
 
 ns.AddStrings("esES", {
+    NEWYEAR_TITLE = "¡Feliz año nuevo!",
+    NEWYEAR_TEXT = "Gracias por jugar en la Darkmoon Arcade. ¡Que el nuevo año te traiga mucha diversión, nuevos récords y buena suerte!",
+    NEWYEAR_CLOSE = "¡Vamos al año nuevo!",
     NEWS_171_4_TITLE = "Botín festivo",
     NEWS_171_4_TEXT = "El Grinch lleva el Sombrero de invierno rojo, el verde y la Varita de Felicidad del recreo: vuestra primera victoria de cada temporada siempre trae uno. Por el camino, regalos del Festival de Invierno se esconden entre los tesoros: galletas de jengibre, sidra, cerveza invernal o muérdago.",
     NEWS_171_HEADLINE = "Mercenaries: Festival de Invierno",
@@ -1216,6 +1228,9 @@ ns.AddStrings("esES", {
 })
 
 ns.AddStrings("ruRU", {
+    NEWYEAR_TITLE = "С Новым годом!",
+    NEWYEAR_TEXT = "Спасибо, что играете в Darkmoon Arcade. Пусть новый год принесёт вам много веселья, новых рекордов и удачи!",
+    NEWYEAR_CLOSE = "Вперёд, в новый год!",
     NEWS_171_4_TITLE = "Праздничная добыча",
     NEWS_171_4_TEXT = "У Гринча с собой красный и зеленый новогодние колпаки и Жезл праздничного веселья – первая победа каждого сезона всегда приносит одну из этих вещей. По пути среди сокровищ прячутся подарки Зимнего покрова: имбирное печенье, сидр, зимний эль или омела.",
     NEWS_171_HEADLINE = "Mercenaries: Зимний покров",
@@ -1516,6 +1531,9 @@ ns.AddStrings("ruRU", {
 })
 
 ns.AddStrings("zhCN", {
+    NEWYEAR_TITLE = "新年快乐！",
+    NEWYEAR_TEXT = "感谢你在 Darkmoon Arcade 中游玩。愿新的一年带给你满满的乐趣、新纪录和好运！",
+    NEWYEAR_CLOSE = "迈向新的一年！",
     NEWS_171_4_TITLE = "节日战利品",
     NEWS_171_4_TEXT = "格林奇身上带着红色冬帽、绿色冬帽和节日魔杖——每个季节的首胜必定获得其中一件。途中，冬幕节礼物藏在宝藏之间：姜饼、苹果酒、冬季麦酒或槲寄生。",
     NEWS_171_HEADLINE = "Mercenaries：冬幕节",

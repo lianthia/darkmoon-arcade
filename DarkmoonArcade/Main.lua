@@ -85,6 +85,7 @@ local function Init()
     ns.SafeCall("Settings", ns.Settings.Register, ns.Settings)
     ns.SafeCall("Flight", Flight.Init, Flight)
     ns.SafeCall("Toast", ns.Toast.Create, ns.Toast)
+    ns.SafeCall("NewYear", ns.NewYear.Init, ns.NewYear)
 end
 
 local function CheckTaxi()
@@ -202,6 +203,9 @@ SlashCmdList.DARKMOONARCADE = function(input)
         Window.frame:Show()
         Window:OpenGame("mercenaries")
         ns.Mercenaries.Module:OpenFxGallery()
+    elseif cmd == "newyear" and ADDON ~= "DarkmoonArcade" then
+        -- Dev copy: shows the New Year window without marking the year as shown.
+        ns.NewYear:Show(true)
     elseif cmd == "minimap" then
         ns.db.minimap = not ns.db.minimap
         ns.Minimap:Update()
