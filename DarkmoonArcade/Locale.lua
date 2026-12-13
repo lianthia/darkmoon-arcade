@@ -9,6 +9,11 @@ function ns.AddStrings(language, values)
 end
 
 ns.AddStrings("enUS", {
+    NEWS_172_1_TITLE = "Fairer bubbles",
+    NEWS_172_1_TEXT = "Murloc Blast no longer hands out colours at random: colours you can actually hit to make a match come far more often than ones buried out of reach. After two shots without a match, the next bubble is sure to make one.",
+    NEWS_172_2_TITLE = "A fairer ceiling",
+    NEWS_172_2_TEXT = "The ceiling moves down after five shots at the most - before, late levels on Hard came down every four. The aiming guide on Hard is longer, too.",
+    NEWS_172_THANKS = "Many thanks to jeanmarielatuile on CurseForge for the honest feedback that Murloc Blast depended far too much on luck!",
     NEWYEAR_TITLE = "Happy New Year!",
     NEWYEAR_TEXT = "Thank you for playing in the Darkmoon Arcade. May the new year bring you lots of fun, high scores and lucky rolls!",
     NEWYEAR_CLOSE = "On to the new year!",
@@ -318,6 +323,11 @@ ns.AddStrings("enUS", {
 })
 
 ns.AddStrings("deDE", {
+    NEWS_172_1_TITLE = "Fairere Blasen",
+    NEWS_172_1_TEXT = "Murloc Blast verteilt die Farben nicht mehr rein zufällig: Farben, mit denen du wirklich eine Gruppe treffen kannst, kommen deutlich öfter als solche, die unerreichbar verschüttet liegen. Nach zwei Schüssen ohne Treffer bringt die nächste Blase garantiert einen.",
+    NEWS_172_2_TITLE = "Fairere Decke",
+    NEWS_172_2_TEXT = "Die Decke rückt frühestens nach fünf Schüssen nach – vorher kam sie in späten Leveln auf Schwer schon alle vier. Die Zielhilfe auf Schwer ist außerdem länger.",
+    NEWS_172_THANKS = "Vielen Dank an jeanmarielatuile auf CurseForge für das ehrliche Feedback, dass Murloc Blast viel zu sehr vom Glück abhing!",
     NEWYEAR_TITLE = "Frohes neues Jahr!",
     NEWYEAR_TEXT = "Danke, dass du in der Darkmoon Arcade spielst. Möge dir das neue Jahr viel Spaß, neue Rekorde und glückliche Würfe bringen!",
     NEWYEAR_CLOSE = "Auf ins neue Jahr!",
@@ -624,6 +634,11 @@ ns.AddStrings("deDE", {
 })
 
 ns.AddStrings("frFR", {
+    NEWS_172_1_TITLE = "Des bulles plus justes",
+    NEWS_172_1_TEXT = "Murloc Blast ne distribue plus les couleurs au hasard : les couleurs avec lesquelles vous pouvez vraiment former un groupe arrivent bien plus souvent que celles enfouies hors de portée. Après deux tirs sans combinaison, la bulle suivante en garantit une.",
+    NEWS_172_2_TITLE = "Un plafond plus juste",
+    NEWS_172_2_TEXT = "Le plafond descend au plus tôt après cinq tirs – avant, dans les derniers niveaux en Difficile, il descendait tous les quatre. Le guide de visée en Difficile est aussi plus long.",
+    NEWS_172_THANKS = "Un grand merci à jeanmarielatuile sur CurseForge pour ce retour honnête : Murloc Blast dépendait beaucoup trop de la chance !",
     NEWYEAR_TITLE = "Bonne année !",
     NEWYEAR_TEXT = "Merci de jouer à la Darkmoon Arcade. Que la nouvelle année vous apporte plein d'amusement, de records et de chance !",
     NEWYEAR_CLOSE = "En route vers la nouvelle année !",
@@ -926,6 +941,11 @@ ns.AddStrings("frFR", {
 })
 
 ns.AddStrings("esES", {
+    NEWS_172_1_TITLE = "Burbujas más justas",
+    NEWS_172_1_TEXT = "Murloc Blast ya no reparte los colores al azar: los colores con los que de verdad puedes formar un grupo salen mucho más a menudo que los que están enterrados fuera de alcance. Tras dos disparos sin acierto, la siguiente burbuja garantiza uno.",
+    NEWS_172_2_TITLE = "Un techo más justo",
+    NEWS_172_2_TEXT = "El techo baja como muy pronto tras cinco disparos; antes, en los últimos niveles en Difícil, bajaba cada cuatro. La guía de puntería en Difícil también es más larga.",
+    NEWS_172_THANKS = "¡Muchas gracias a jeanmarielatuile en CurseForge por su sincero comentario de que Murloc Blast dependía demasiado de la suerte!",
     NEWYEAR_TITLE = "¡Feliz año nuevo!",
     NEWYEAR_TEXT = "Gracias por jugar en la Darkmoon Arcade. ¡Que el nuevo año te traiga mucha diversión, nuevos récords y buena suerte!",
     NEWYEAR_CLOSE = "¡Vamos al año nuevo!",
@@ -1228,6 +1248,11 @@ ns.AddStrings("esES", {
 })
 
 ns.AddStrings("ruRU", {
+    NEWS_172_1_TITLE = "Честные шарики",
+    NEWS_172_1_TEXT = "Murloc Blast больше не раздаёт цвета наугад: цвета, которыми действительно можно собрать группу, выпадают гораздо чаще, чем засыпанные вне досягаемости. После двух выстрелов без совпадения следующий шарик гарантированно даст совпадение.",
+    NEWS_172_2_TITLE = "Честный потолок",
+    NEWS_172_2_TEXT = "Потолок опускается не чаще, чем раз в пять выстрелов – раньше на поздних уровнях на «Сложно» он опускался каждые четыре. Линия прицела на «Сложно» стала длиннее.",
+    NEWS_172_THANKS = "Большое спасибо jeanmarielatuile на CurseForge за честный отзыв о том, что в Murloc Blast слишком многое зависело от удачи!",
     NEWYEAR_TITLE = "С Новым годом!",
     NEWYEAR_TEXT = "Спасибо, что играете в Darkmoon Arcade. Пусть новый год принесёт вам много веселья, новых рекордов и удачи!",
     NEWYEAR_CLOSE = "Вперёд, в новый год!",
@@ -1531,6 +1556,11 @@ ns.AddStrings("ruRU", {
 })
 
 ns.AddStrings("zhCN", {
+    NEWS_172_1_TITLE = "更公平的泡泡",
+    NEWS_172_1_TEXT = "Murloc Blast 不再完全随机地发放颜色：你真正能打中并消除的颜色出现得多得多，被埋在够不着位置的颜色则很少出现。连续两次没有消除后，下一颗泡泡必定能消除。",
+    NEWS_172_2_TITLE = "更公平的顶板",
+    NEWS_172_2_TEXT = "顶板最快每五发才下降一次——此前困难难度的后期关卡每四发就下降。困难难度的瞄准线也更长了。",
+    NEWS_172_THANKS = "非常感谢 CurseForge 用户 jeanmarielatuile 坦诚地指出 Murloc Blast 太依赖运气！",
     NEWYEAR_TITLE = "新年快乐！",
     NEWYEAR_TEXT = "感谢你在 Darkmoon Arcade 中游玩。愿新的一年带给你满满的乐趣、新纪录和好运！",
     NEWYEAR_CLOSE = "迈向新的一年！",

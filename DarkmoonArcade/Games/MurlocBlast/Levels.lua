@@ -19,12 +19,16 @@ function Levels.IsColor(value)
     return type(value) == "number" and value <= Levels.MAX_COLORS
 end
 
+-- The ceiling moves down after at most this many shots; fewer made late levels on hard a matter of
+-- luck even for a perfect aim (tools/balance_murlocblast.py).
+Levels.MIN_DROP = 5
+
 Levels.DIFFICULTIES = { "easy", "normal", "hard" }
 
 Levels.difficulty = {
     easy = { colorShift = -1, maxColors = 5, dropShift = 3, stoneFrom = 12, stoneRate = 1, guide = 900 },
     normal = { colorShift = 0, maxColors = 6, dropShift = 0, stoneFrom = 6, stoneRate = 2, guide = 340 },
-    hard = { colorShift = 1, maxColors = 8, dropShift = -2, stoneFrom = 3, stoneRate = 3, guide = 130 },
+    hard = { colorShift = 1, maxColors = 8, dropShift = -2, stoneFrom = 3, stoneRate = 3, guide = 220 },
 }
 
 -- Even rows have 12 characters, odd rows 11. "." is empty, "X" is stone.
@@ -92,7 +96,7 @@ function Levels.ColorCount(level, difficulty)
 end
 
 function Levels.DropInterval(level, difficulty)
-    return math.max(4, 9 - math.floor(level / 4) + Settings(difficulty).dropShift)
+    return math.max(Levels.MIN_DROP, 9 - math.floor(level / 4) + Settings(difficulty).dropShift)
 end
 
 function Levels.StoneChance(level, difficulty)
@@ -158,7 +162,7 @@ function Levels.Load(grid, level, difficulty)
     end
     local drop = data and (data.drop + Settings(difficulty).dropShift) or Levels.DropInterval(level, difficulty)
     return {
-        drop = math.max(4, drop),
+        drop = math.max(Levels.MIN_DROP, drop),
         guide = Settings(difficulty).guide,
     }
 end

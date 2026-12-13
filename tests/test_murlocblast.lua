@@ -198,6 +198,47 @@ test("bot plays 30 games without errors", function()
     end
 end)
 
+test("fair colours: what can pop comes far more often than what lies buried", function()
+    local seed = 5
+    local rng = function(n) seed = (seed * 16807) % 2147483647; return (seed % n) + 1 end
+    local game = Game.New(rng)
+    game:StartLevel(1)
+    local grid = game.grid
+    grid:Clear()
+    -- Red hangs open in a pair at the bottom; blue sits only in row 0 behind a wall of stones.
+    for c = 0, grid:RowWidth(0) - 1 do grid:Set(0, c, 4) end
+    for c = 0, grid:RowWidth(1) - 1 do grid:Set(1, c, Levels.STONE) end
+    grid:Set(2, 4, 1)
+    grid:Set(2, 5, 1)
+    game.boardVersion = game.boardVersion + 1
+    local outlook = game:ColorOutlook()
+    eq(outlook[1], "pop", "red completes a group")
+    eq(outlook[4], "buried", "blue is out of reach")
+    local red = 0
+    for _ = 1, 400 do if game:PickColor() == 1 then red = red + 1 end end
+    assert(red > 300, "red most of the time: " .. red)
+    Game.FAIR = false
+    local even = 0
+    for _ = 1, 400 do if game:PickColor() == 1 then even = even + 1 end end
+    Game.FAIR = true
+    assert(even < 260, "the old pick was even: " .. even)
+    -- Bad-luck protection: two shots without a pop, then the bubble to shoot pops.
+    game.current, game.next, game.dry = 4, 4, Game.PITY_AFTER
+    game:Pity()
+    eq(game.current, 1, "pity hands out a popping colour")
+end)
+
+test("the ceiling never drops faster than every five shots", function()
+    for _, d in ipairs(Levels.DIFFICULTIES) do
+        for level = 1, 40 do
+            local game = Game.New(function(n) return 1 end)
+            game.difficulty = d
+            game:StartLevel(level)
+            assert(game.dropInterval >= Levels.MIN_DROP, d .. " level " .. level .. ": " .. game.dropInterval)
+        end
+    end
+end)
+
 test("aim trace bounces off walls", function()
     local game = Game.New()
     game:StartLevel(1)

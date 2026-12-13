@@ -25,6 +25,13 @@ Game.BOMB_EVERY = 3
 Game.MIN_ANGLE = math.rad(8)
 Game.HIT_FACTOR = 0.82
 Game.MAX_COMBO = 5
+-- Fair colours: a colour that would complete a group somewhere the player can shoot comes far more
+-- often than one only buried out of reach; after PITY_AFTER shots without a pop, the bubble to shoot
+-- is one that can pop (when the board has one). FAIR off gives the old even pick (for comparison).
+Game.FAIR = true
+Game.PITY_AFTER = 2
+Game.AIM_SAMPLES = 72
+Game.WEIGHT = { pop = 6, touch = 2, buried = 1 }
 
 function Game.New(random)
     local g = setmetatable({}, Game)
@@ -44,6 +51,7 @@ function Game.New(random)
     g.drops = 0
     g.shotsUntilDrop = 0
     g.onEvent = function() end
+    g.dry = 0
     return g
 end
 
@@ -60,10 +68,83 @@ function Game:CellPosition(r, c)
     return x, y + self:CeilingY()
 end
 
+-- Where a shot can end up: the empty cells a shot lands in, over AIM_SAMPLES angles (cached until
+-- the board changes).
+function Game:LandingCells()
+    if self.landingCache and self.landingCacheFor == self.boardVersion then return self.landingCache end
+    local cells, seen = {}, {}
+    local grid = self.grid
+    local h = Game.RADIUS * 0.4
+    for i = 0, Game.AIM_SAMPLES - 1 do
+        local angle = Game.MIN_ANGLE + (math.pi - 2 * Game.MIN_ANGLE) * i / (Game.AIM_SAMPLES - 1)
+        local body = { x = self.launchX, y = self.launchY, vx = math.cos(angle), vy = -math.sin(angle) }
+        for _ = 1, 2000 do
+            if self:Step(body, h) == "hit" then
+                local r, c = grid:NearestEmpty(body.x, body.y - self:CeilingY())
+                if r then
+                    local k = r * 100 + c
+                    if not seen[k] then
+                        seen[k] = true
+                        cells[#cells + 1] = { r, c, angle = angle }
+                    end
+                end
+                break
+            end
+        end
+    end
+    self.landingCache, self.landingCacheFor = cells, self.boardVersion
+    return cells
+end
+
+-- What each colour on the board can do from the reachable cells: "pop" (completes a group of three
+-- or more), "touch" (lands next to its colour) or "buried" (only out of reach).
+function Game:ColorOutlook()
+    local grid = self.grid
+    local out = {}
+    for _, color in ipairs(grid:ColorsPresent()) do out[color] = "buried" end
+    for _, cell in ipairs(self:LandingCells()) do
+        local r, c = cell[1], cell[2]
+        for _, n in ipairs(grid:Neighbors(r, c)) do
+            local color = grid:Get(n[1], n[2])
+            if out[color] == "buried" then out[color] = "touch" end
+        end
+        for color, state in pairs(out) do
+            if state ~= "pop" then
+                grid:Set(r, c, color)
+                if #grid:FindGroup(r, c) >= 3 then out[color] = "pop" end
+                grid:Set(r, c, nil)
+            end
+        end
+    end
+    return out
+end
+
+-- The next bubble's colour: weighted by what it can do on this board (see Game.FAIR).
 function Game:PickColor()
     local colors = self.grid:ColorsPresent()
     if #colors == 0 then return 1 end
-    return colors[self.random(#colors)]
+    if not Game.FAIR then return colors[self.random(#colors)] end
+    local outlook = self:ColorOutlook()
+    local total = 0
+    for _, color in ipairs(colors) do total = total + Game.WEIGHT[outlook[color]] end
+    local roll = self.random(total)
+    for _, color in ipairs(colors) do
+        roll = roll - Game.WEIGHT[outlook[color]]
+        if roll <= 0 then return color end
+    end
+    return colors[#colors]
+end
+
+-- Bad-luck protection: after PITY_AFTER shots without a pop, the bubble to shoot can pop.
+function Game:Pity()
+    if not Game.FAIR or self.dry < Game.PITY_AFTER then return end
+    local outlook = self:ColorOutlook()
+    if outlook[self.current] == "pop" or outlook[self.next] == "pop" or self.current == Levels.BOMB then return end
+    local popping = {}
+    for _, color in ipairs(self.grid:ColorsPresent()) do
+        if outlook[color] == "pop" then popping[#popping + 1] = color end
+    end
+    if #popping > 0 then self.current = popping[self.random(#popping)] end
 end
 
 function Game:StartLevel(level, keepScore)
@@ -76,7 +157,9 @@ function Game:StartLevel(level, keepScore)
     self.drops = 0
     self.shots = 0
     self.combo = 0
+    self.dry = 0
     self.shot = nil
+    self.boardVersion = (self.boardVersion or 0) + 1
     self.current = self:PickColor()
     self.next = self:PickColor()
     self.state = "PLAYING"
@@ -216,6 +299,7 @@ function Game:RemoveCells(cells)
     for i = 1, #cells do
         self.grid:Set(cells[i][1], cells[i][2], nil)
     end
+    self.boardVersion = (self.boardVersion or 0) + 1
     return payload
 end
 
@@ -243,6 +327,7 @@ function Game:Land(shot)
         return
     end
     grid:Set(r, c, shot.color)
+    self.boardVersion = (self.boardVersion or 0) + 1
     local lx, ly = self:CellPosition(r, c)
     self:Emit("land", { r = r, c = c, x = lx, y = ly, color = shot.color })
 
@@ -256,6 +341,7 @@ function Game:Land(shot)
     end
 
     if cleared then
+        self.dry = 0
         self.combo = math.min(self.combo + 1, Game.MAX_COMBO)
         local popped = self:RemoveCells(cleared)
         local popPoints = #popped * 10 * self.combo
@@ -273,6 +359,7 @@ function Game:Land(shot)
         end
     else
         self.combo = 0
+        self.dry = self.dry + 1
     end
 
     if #grid:ColorsPresent() == 0 then
@@ -294,6 +381,7 @@ function Game:Land(shot)
     self.shotsUntilDrop = self.shotsUntilDrop - 1
     if self.shotsUntilDrop <= 0 then
         self.drops = self.drops + 1
+        self.boardVersion = self.boardVersion + 1
         self.shotsUntilDrop = self.dropInterval
         self:Emit("ceiling", { drops = self.drops })
     elseif self.shotsUntilDrop <= 2 then
@@ -310,6 +398,7 @@ function Game:Land(shot)
     for _, color in ipairs(grid:ColorsPresent()) do present[color] = true end
     if not present[self.current] and self.current ~= Levels.BOMB then self.current = self:PickColor() end
     if not present[self.next] and self.next ~= Levels.BOMB then self.next = self:PickColor() end
+    self:Pity()
     self:Emit("board")
 end
 
