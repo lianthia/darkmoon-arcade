@@ -212,7 +212,8 @@ end
 -- "More addons from us": our other addons for WoW: Forever, each with its logo (shipped here, so it shows
 -- without the other addon), what it is, and whether it is installed or where to get it. Only on this page.
 OptionsView.MORE = {
-    { folder = "ForeverQoLPanel", name = "Forever QoL Panel", logo = "launcher/more_foreverqolpanel", text = "MORE_FQP",
+    -- Readycheck (formerly Forever QoL Panel): the addon's folder and CurseForge address kept the old name.
+    { folder = "ForeverQoLPanel", name = "Readycheck", logo = "launcher/more_readycheck", text = "MORE_FQP",
         url = "https://www.curseforge.com/wow/addons/forever-qol-panel" },
 }
 

@@ -1393,7 +1393,7 @@ assert(math.abs(DarkmoonArcadeDB.scale - 1.1) < 0.001, "scale stepped back")
 local morePage = #ns.OptionsView.panels
 ns.OptionsView.navButtons[morePage]._scripts.OnClick(ns.OptionsView.navButtons[morePage])
 local tile = ns.OptionsView.panels[morePage].tiles[1]
-assert(tile and tile.link._shown, "more addons: link to Forever QoL Panel")
+assert(tile and tile.link._shown, "more addons: link to Readycheck")
 tile.link._scripts.OnClick(tile.link)
 ns.OptionsView:SelectTab(1)
 for _, row in ipairs(ns.OptionsView.rows) do
