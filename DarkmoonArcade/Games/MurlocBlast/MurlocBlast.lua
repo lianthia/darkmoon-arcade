@@ -239,6 +239,13 @@ function Module:AbandonRun()
     self:ShowMenuBoard()
 end
 
+-- Logging out or reloading mid-run: the run so far still counts towards the highscores.
+function Module:SaveOpenRun()
+    local game = self.game
+    local state = game and game.state
+    if game and game.score > 0 and (state == "PLAYING" or state == "PAUSED" or state == "CLEAR") then self:RecordScore() end
+end
+
 function Module:Pause(info)
     local game = self.game
     if not game then return end

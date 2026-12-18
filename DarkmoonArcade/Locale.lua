@@ -9,6 +9,9 @@ function ns.AddStrings(language, values)
 end
 
 ns.AddStrings("enUS", {
+    NEWS_173_1_TITLE = "No highscore lost",
+    NEWS_173_1_TEXT = "Logging out or reloading the interface in the middle of a game no longer throws your score away: the run so far is entered in the highscores. Murloc Blast, Jewels of Uldum, Spellbounce, Darkmoon Deck, Flappy Griffin, Lantern Leap and Goblin Slots.",
+    NEWS_173_THANKS = "Many thanks to OMGbutwhy on CurseForge for reporting that new highscores went missing!",
     NEWS_172_1_TITLE = "Fairer bubbles",
     NEWS_172_1_TEXT = "Murloc Blast no longer hands out colours at random: colours you can actually hit to make a match come far more often than ones buried out of reach. After two shots without a match, the next bubble is sure to make one.",
     NEWS_172_2_TITLE = "A fairer ceiling",
@@ -323,6 +326,9 @@ ns.AddStrings("enUS", {
 })
 
 ns.AddStrings("deDE", {
+    NEWS_173_1_TITLE = "Kein Highscore geht verloren",
+    NEWS_173_1_TEXT = "Wer mitten im Spiel ausloggt oder die Oberfläche neu lädt, verliert seine Punkte nicht mehr: Der bisherige Lauf wird in die Highscores eingetragen. Murloc Blast, Jewels of Uldum, Spellbounce, Darkmoon Deck, Flappy Griffin, Lantern Leap und Goblin Slots.",
+    NEWS_173_THANKS = "Vielen Dank an OMGbutwhy auf CurseForge für den Hinweis, dass neue Highscores verloren gingen!",
     NEWS_172_1_TITLE = "Fairere Blasen",
     NEWS_172_1_TEXT = "Murloc Blast verteilt die Farben nicht mehr rein zufällig: Farben, mit denen du wirklich eine Gruppe treffen kannst, kommen deutlich öfter als solche, die unerreichbar verschüttet liegen. Nach zwei Schüssen ohne Treffer bringt die nächste Blase garantiert einen.",
     NEWS_172_2_TITLE = "Fairere Decke",
@@ -634,6 +640,9 @@ ns.AddStrings("deDE", {
 })
 
 ns.AddStrings("frFR", {
+    NEWS_173_1_TITLE = "Plus aucun record perdu",
+    NEWS_173_1_TEXT = "Se déconnecter ou recharger l'interface en pleine partie ne fait plus perdre votre score : la partie en cours est inscrite dans les records. Murloc Blast, Jewels of Uldum, Spellbounce, Darkmoon Deck, Flappy Griffin, Lantern Leap et Goblin Slots.",
+    NEWS_173_THANKS = "Un grand merci à OMGbutwhy sur CurseForge d'avoir signalé que de nouveaux records disparaissaient !",
     NEWS_172_1_TITLE = "Des bulles plus justes",
     NEWS_172_1_TEXT = "Murloc Blast ne distribue plus les couleurs au hasard : les couleurs avec lesquelles vous pouvez vraiment former un groupe arrivent bien plus souvent que celles enfouies hors de portée. Après deux tirs sans combinaison, la bulle suivante en garantit une.",
     NEWS_172_2_TITLE = "Un plafond plus juste",
@@ -941,6 +950,9 @@ ns.AddStrings("frFR", {
 })
 
 ns.AddStrings("esES", {
+    NEWS_173_1_TITLE = "Ningún récord perdido",
+    NEWS_173_1_TEXT = "Desconectarte o recargar la interfaz en plena partida ya no te hace perder la puntuación: la partida hasta ese momento se anota en los récords. Murloc Blast, Jewels of Uldum, Spellbounce, Darkmoon Deck, Flappy Griffin, Lantern Leap y Goblin Slots.",
+    NEWS_173_THANKS = "¡Muchas gracias a OMGbutwhy en CurseForge por avisar de que se perdían récords nuevos!",
     NEWS_172_1_TITLE = "Burbujas más justas",
     NEWS_172_1_TEXT = "Murloc Blast ya no reparte los colores al azar: los colores con los que de verdad puedes formar un grupo salen mucho más a menudo que los que están enterrados fuera de alcance. Tras dos disparos sin acierto, la siguiente burbuja garantiza uno.",
     NEWS_172_2_TITLE = "Un techo más justo",
@@ -1248,6 +1260,9 @@ ns.AddStrings("esES", {
 })
 
 ns.AddStrings("ruRU", {
+    NEWS_173_1_TITLE = "Рекорды больше не теряются",
+    NEWS_173_1_TEXT = "Если выйти из игры или перезагрузить интерфейс посреди партии, очки больше не пропадают: текущий забег заносится в таблицу рекордов. Murloc Blast, Jewels of Uldum, Spellbounce, Darkmoon Deck, Flappy Griffin, Lantern Leap и Goblin Slots.",
+    NEWS_173_THANKS = "Большое спасибо OMGbutwhy на CurseForge за сообщение о пропадающих рекордах!",
     NEWS_172_1_TITLE = "Честные шарики",
     NEWS_172_1_TEXT = "Murloc Blast больше не раздаёт цвета наугад: цвета, которыми действительно можно собрать группу, выпадают гораздо чаще, чем засыпанные вне досягаемости. После двух выстрелов без совпадения следующий шарик гарантированно даст совпадение.",
     NEWS_172_2_TITLE = "Честный потолок",
@@ -1556,6 +1571,9 @@ ns.AddStrings("ruRU", {
 })
 
 ns.AddStrings("zhCN", {
+    NEWS_173_1_TITLE = "高分不再丢失",
+    NEWS_173_1_TEXT = "游戏进行中登出或重载界面时，分数不再丢失：当前这一局会记入高分榜。适用于 Murloc Blast、Jewels of Uldum、Spellbounce、Darkmoon Deck、Flappy Griffin、Lantern Leap 和 Goblin Slots。",
+    NEWS_173_THANKS = "非常感谢 CurseForge 上的 OMGbutwhy 报告新高分丢失的问题！",
     NEWS_172_1_TITLE = "更公平的泡泡",
     NEWS_172_1_TEXT = "Murloc Blast 不再完全随机地发放颜色：你真正能打中并消除的颜色出现得多得多，被埋在够不着位置的颜色则很少出现。连续两次没有消除后，下一颗泡泡必定能消除。",
     NEWS_172_2_TITLE = "更公平的顶板",

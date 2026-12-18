@@ -575,6 +575,15 @@ function Module:Enter()
     self.overlay:Refresh()
 end
 
+-- Logging out or reloading mid-run: the run so far still counts towards the highscores.
+function Module:SaveOpenRun()
+    local game = self.game
+    local state = game and game.state
+    if game and (game.earned or 0) > 0 and (state == "SPIN" or state == "PICK") then
+        Scores.Record(self.id, "default", { score = game.earned, rents = game.rentsPaid })
+    end
+end
+
 function Module:Leave() end
 
 function Module:RefreshTexts()

@@ -163,6 +163,11 @@ events:SetScript("OnEvent", function(_, event, arg1)
             Window.frame:Hide()
             ns.Print(L.COMBAT)
         end
+    elseif event == "PLAYER_LOGOUT" then
+        -- Logging out or reloading: runs still going are entered in the highscores (CurseForge report).
+        for id, game in pairs(ns.Arcade.games) do
+            if game.SaveOpenRun then ns.SafeCall(id, game.SaveOpenRun, game) end
+        end
     elseif event == "PLAYER_CONTROL_LOST" or event == "PLAYER_CONTROL_GAINED" then
         -- UnitOnTaxi flips slightly after the control events fire.
         C_Timer.After(0.5, CheckTaxi)
@@ -176,6 +181,7 @@ events:RegisterEvent("PLAYER_CONTROL_LOST")
 events:RegisterEvent("PLAYER_CONTROL_GAINED")
 events:RegisterEvent("PLAYER_ALIVE")
 events:RegisterEvent("PLAYER_UNGHOST")
+events:RegisterEvent("PLAYER_LOGOUT")
 
 SLASH_DARKMOONARCADE1 = "/arcade"
 SLASH_DARKMOONARCADE2 = "/darkmoon"

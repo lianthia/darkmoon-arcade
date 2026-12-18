@@ -26,6 +26,13 @@ local CAMP_ART, CAMP_V0, CAMP_V1 = 2821800, 0.255, 0.815
 -- is dimmed and says so.
 News.VERSIONS = {
     {
+        version = "1.7.3",
+        items = {
+            { icon = "Achievement_General", key = 1 },
+        },
+        thanks = "INV_ValentinesCard02",
+    },
+    {
         version = "1.7.2",
         items = {
             { icon = "INV_Misc_Fish_14", key = 1 },

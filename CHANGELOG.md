@@ -1,9 +1,7 @@
-### Darkmoon Arcade 1.7.2
+### Darkmoon Arcade 1.7.3
 
-#### Murloc Blast
-- **Fairer bubbles:** colours are no longer handed out at random - colours you can actually hit to make a match come far more often than ones buried out of reach. After two shots without a match, the next bubble is sure to make one.
-- **A fairer ceiling:** it moves down after five shots at the most (late levels on Hard came down every four). The aiming guide on Hard is longer, too.
+- **No highscore lost:** logging out or reloading the interface in the middle of a game no longer throws your score away - the run so far is entered in the highscores (Murloc Blast, Jewels of Uldum, Spellbounce, Darkmoon Deck, Flappy Griffin, Lantern Leap, Goblin Slots).
 
-Thank you for your feedback on CurseForge - it helps make the arcade better!
+Many thanks to OMGbutwhy on CurseForge for reporting that new highscores went missing!
 
 Ideas, wishes or bugs? Let us know on CurseForge or GitHub.

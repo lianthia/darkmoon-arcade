@@ -610,7 +610,7 @@ do
     g.topY = 1e9
     Tick(8)
     assert(g.state == "OVER" and ll.overlay.current == "over", "lantern leap: game over page")
-    assert(ns.Scores.Best("lanternleap", "default") and settings.bestHeight > 0, "lantern leap: score and height kept")
+    assert(ns.Scores.Best("lanternleap", "default") == g.score and settings.bestHeight > 0, "lantern leap: score and height kept")
     local sidebar = ll:Sidebar()
     assert(sidebar.score == g.score and sidebar.info:find("m"), "lantern leap: sidebar")
     -- Theme: automatic follows the calendar.
@@ -1635,5 +1635,24 @@ for _, line in ipairs(printed) do
     if tostring(line):find("error") then error("captured: " .. tostring(line)) end
 end
 assert(not DarkmoonArcadeDB.errors, "errors recorded in SavedVariables")
+
+-- Logging out mid-run (CurseForge report): every game enters the run so far in its highscores.
+for id, score in pairs({ murlocblast = 4321, jewelsofuldum = 4322, spellbounce = 4323, darkmoondeck = 4324,
+        flappygriffin = 43, lanternleap = 4326, goblinslots = 4327 }) do
+    local m = ns.Arcade.games[id]
+    if not m.game then SlashCmdList.DARKMOONARCADE(id) end
+    local g = m.game
+    m.finished = false
+    if id == "goblinslots" then g.state, g.earned = "SPIN", score else g.state, g.score = "PAUSED", score end
+end
+Fire("PLAYER_LOGOUT")
+for id, score in pairs({ murlocblast = 4321, jewelsofuldum = 4322, spellbounce = 4323, darkmoondeck = 4324,
+        flappygriffin = 43, lanternleap = 4326, goblinslots = 4327 }) do
+    local m = ns.Arcade.games[id]
+    local bucket = (id == "murlocblast" and m.game.difficulty) or (id == "jewelsofuldum" and m.game.mode) or "default"
+    local found
+    for _, e in ipairs(ns.Scores.List(id, bucket)) do if e.score == score then found = true end end
+    assert(found, "open run saved on logout: " .. id)
+end
 
 return results.murloc, results.flappy, results.clicks, results.best
